@@ -1,0 +1,14 @@
+{
+  "bounds": [
+    100.528,
+    13.744,
+    100.56,
+    13.766
+  ],
+  "expected_nodes": 1338,
+  "expected_edges": 1647,
+  "status": "Regenerated broader road map around the Makkasan and Ratchathewi illustration area. The original crop was not recovered.",
+  "original_artwork_recovered": false,
+  "selection_method": "Explicit geographic rectangle around the landmark area identified in the manuscript caption. Selection is induced on retained driving network nodes inside the rectangle.",
+  "source": "Released Bangkok driving network topology and manuscript landmark context"
+}

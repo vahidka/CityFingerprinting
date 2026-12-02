@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "city-fingerprinting"
+version = "1.0.0"
+description = "Topology based localization and uniqueness in urban driving networks"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "networkx==3.7",
+  "igraph==1.0.0",
+  "numpy==2.3.5",
+  "matplotlib==3.11.2",
+  "openpyxl==3.1.5",
+  "pillow==13.0.0",
+  "pyproj==3.8.0",
+]
+
+[project.scripts]
+road-fingerprinting = "road_fingerprinting.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

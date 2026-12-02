@@ -1,0 +1,320 @@
+[
+  {
+    "slug": "amsterdam",
+    "name": "Amsterdam",
+    "lon": 4.8936041,
+    "lat": 52.3727598
+  },
+  {
+    "slug": "ankara",
+    "name": "Ankara",
+    "lon": 32.7059948,
+    "lat": 39.7160439
+  },
+  {
+    "slug": "bangkok",
+    "name": "Bangkok",
+    "lon": 100.6224463,
+    "lat": 13.8245796
+  },
+  {
+    "slug": "barcelona",
+    "name": "Barcelona",
+    "lon": 2.1525883651098905,
+    "lat": 41.3939126
+  },
+  {
+    "slug": "beijing",
+    "name": "Beijing",
+    "lon": 116.3912972,
+    "lat": 39.9057136
+  },
+  {
+    "slug": "berlin",
+    "name": "Berlin",
+    "lon": 13.3951309,
+    "lat": 52.5173885
+  },
+  {
+    "slug": "boston",
+    "name": "Boston",
+    "lon": -70.9788771,
+    "lat": 42.3544455
+  },
+  {
+    "slug": "brusselscapital",
+    "name": "Brussels",
+    "lon": 4.375304132256188,
+    "lat": 50.83879505
+  },
+  {
+    "slug": "buenos_aires",
+    "name": "Buenos Aires",
+    "lon": -58.3887904,
+    "lat": -34.6095579
+  },
+  {
+    "slug": "cairo",
+    "name": "Cairo",
+    "lon": 31.563370237647135,
+    "lat": 30.0352073
+  },
+  {
+    "slug": "chigago",
+    "name": "Chicago",
+    "lon": -87.756525,
+    "lat": 41.8197385
+  },
+  {
+    "slug": "copenhagen",
+    "name": "Copenhagen",
+    "lon": 12.6032048,
+    "lat": 55.663304
+  },
+  {
+    "slug": "dubai",
+    "name": "Dubai",
+    "lon": 55.18853865430702,
+    "lat": 25.074282349999997
+  },
+  {
+    "slug": "dublin",
+    "name": "Dublin",
+    "lon": -6.2602732,
+    "lat": 53.3497645
+  },
+  {
+    "slug": "frankfurt",
+    "name": "Frankfurt",
+    "lon": 8.6820917,
+    "lat": 50.1106444
+  },
+  {
+    "slug": "fukuoka",
+    "name": "Fukuoka",
+    "lon": 130.6180016,
+    "lat": 33.6251241
+  },
+  {
+    "slug": "geneva",
+    "name": "Geneva",
+    "lon": 6.1423106290939335,
+    "lat": 46.2047169
+  },
+  {
+    "slug": "helsinki",
+    "name": "Helsinki",
+    "lon": 24.99656809839623,
+    "lat": 60.115186800000004
+  },
+  {
+    "slug": "hong_kong",
+    "name": "Hong Kong Island",
+    "lon": 114.1628131,
+    "lat": 22.2793278
+  },
+  {
+    "slug": "istanbul",
+    "name": "Istanbul",
+    "lon": 29.0509414,
+    "lat": 41.0707456
+  },
+  {
+    "slug": "izmir",
+    "name": "Izmir",
+    "lon": 27.02997,
+    "lat": 38.23166
+  },
+  {
+    "slug": "jakarta",
+    "name": "Jakarta",
+    "lon": 106.827183,
+    "lat": -6.1753942
+  },
+  {
+    "slug": "juhansburg",
+    "name": "Johannesburg",
+    "lon": 27.919477916666665,
+    "lat": -26.214795000000002
+  },
+  {
+    "slug": "kuala_lumpur",
+    "name": "Kuala Lumpur",
+    "lon": 101.6942371,
+    "lat": 3.1516964
+  },
+  {
+    "slug": "lasvegas",
+    "name": "Las Vegas",
+    "lon": -115.148516,
+    "lat": 36.1672559
+  },
+  {
+    "slug": "london",
+    "name": "London",
+    "lon": -0.14405508452768728,
+    "lat": 51.4893335
+  },
+  {
+    "slug": "los_angeles",
+    "name": "Los Angeles",
+    "lon": -118.242766,
+    "lat": 34.0536909
+  },
+  {
+    "slug": "madrid",
+    "name": "Madrid",
+    "lon": -3.6858228874917156,
+    "lat": 40.477791499999995
+  },
+  {
+    "slug": "melbourne",
+    "name": "Melbourne",
+    "lon": 144.9631608,
+    "lat": -37.8142176
+  },
+  {
+    "slug": "mexico_city",
+    "name": "Mexico City",
+    "lon": -99.1514677,
+    "lat": 19.3207722
+  },
+  {
+    "slug": "milan",
+    "name": "Milan",
+    "lon": 9.1896346,
+    "lat": 45.4641943
+  },
+  {
+    "slug": "moscow",
+    "name": "Moscow",
+    "lon": 37.6174943,
+    "lat": 55.7504461
+  },
+  {
+    "slug": "mumbai",
+    "name": "Mumbai",
+    "lon": 72.8508853,
+    "lat": 19.0944248
+  },
+  {
+    "slug": "newyork",
+    "name": "New York",
+    "lon": -74.0060152,
+    "lat": 40.7127281
+  },
+  {
+    "slug": "osaka",
+    "name": "Osaka",
+    "lon": 135.490357,
+    "lat": 34.6198813
+  },
+  {
+    "slug": "ottawa",
+    "name": "Ottawa",
+    "lon": -75.6901106,
+    "lat": 45.4208777
+  },
+  {
+    "slug": "paris",
+    "name": "Paris",
+    "lon": 2.3200410217200766,
+    "lat": 48.8588897
+  },
+  {
+    "slug": "rodos",
+    "name": "Rhodes",
+    "lon": 27.919418145633188,
+    "lat": 36.17262995
+  },
+  {
+    "slug": "san_francisco",
+    "name": "San Francisco",
+    "lon": -122.419906,
+    "lat": 37.7790262
+  },
+  {
+    "slug": "sao_paulo",
+    "name": "Sao Paulo",
+    "lon": -46.71680311042481,
+    "lat": -23.682648
+  },
+  {
+    "slug": "seoul",
+    "name": "Seoul",
+    "lon": 126.9782914,
+    "lat": 37.5666791
+  },
+  {
+    "slug": "shanghai",
+    "name": "Shanghai",
+    "lon": 121.4890497,
+    "lat": 31.2252985
+  },
+  {
+    "slug": "singapur",
+    "name": "Singapore",
+    "lon": 103.8194992,
+    "lat": 1.357107
+  },
+  {
+    "slug": "stockholm",
+    "name": "Stockholm",
+    "lon": 18.0710935,
+    "lat": 59.3251172
+  },
+  {
+    "slug": "sydney",
+    "name": "Sydney",
+    "lon": 151.2164539,
+    "lat": -33.8548157
+  },
+  {
+    "slug": "taipei",
+    "name": "Taipei",
+    "lon": 121.5636796,
+    "lat": 25.0375198
+  },
+  {
+    "slug": "tel_aviv",
+    "name": "Tel Aviv",
+    "lon": 34.7818064,
+    "lat": 32.0852997
+  },
+  {
+    "slug": "tokyo",
+    "name": "Tokyo",
+    "lon": 139.7594549,
+    "lat": 35.6828387
+  },
+  {
+    "slug": "toronto",
+    "name": "Toronto",
+    "lon": -79.3839347,
+    "lat": 43.6534817
+  },
+  {
+    "slug": "vancouver",
+    "name": "Vancouver",
+    "lon": -123.113952,
+    "lat": 49.2608724
+  },
+  {
+    "slug": "vienna",
+    "name": "Vienna",
+    "lon": 16.371215973799906,
+    "lat": 48.2202097
+  },
+  {
+    "slug": "washington",
+    "name": "Washington, DC",
+    "lon": -77.0365427,
+    "lat": 38.8950368
+  },
+  {
+    "slug": "zurich",
+    "name": "Zurich",
+    "lon": 8.5410422,
+    "lat": 47.3744489
+  }
+]

@@ -1,0 +1,553 @@
+{
+  "dataset_version": "corrected53-copenhagen-dk-2026-12-03",
+  "city_count": 53,
+  "workbook_count": 109,
+  "total_excel_bytes": 596475949,
+  "files": [
+    {
+      "path": "results/cities/amsterdam.xlsx",
+      "bytes": 1529078,
+      "sha256": "d4bbf1b3669ce1816af043089d0aca2c2483711dcfc92c0a67b6f21fe7e5520b"
+    },
+    {
+      "path": "results/cities/ankara.xlsx",
+      "bytes": 18472692,
+      "sha256": "de290eb00abde227edf8eebac5307e13e0d67402e9a6972aa6f5a61be8f7226b"
+    },
+    {
+      "path": "results/cities/bangkok.xlsx",
+      "bytes": 29085927,
+      "sha256": "5c6bb3dfb89570324a9c7a87c0dc645e74edda5da3ab46aa7140c2534dddd4af"
+    },
+    {
+      "path": "results/cities/barcelona.xlsx",
+      "bytes": 1028637,
+      "sha256": "457d64f52e0166f6b502103c51db6793159ded780cf12706293ab751dbafb7cf"
+    },
+    {
+      "path": "results/cities/beijing.xlsx",
+      "bytes": 25926807,
+      "sha256": "0950932726e74c3bf692eab6ac0eae335ef7e07e3c9b6f69a2fc2c759e3cf2fb"
+    },
+    {
+      "path": "results/cities/berlin.xlsx",
+      "bytes": 3326016,
+      "sha256": "9dab89e57dc9532d88261029455d5bf6d5f38c8a60e363f9e5cba054393fbe6b"
+    },
+    {
+      "path": "results/cities/boston.xlsx",
+      "bytes": 1548312,
+      "sha256": "6c85f9c91e0e422a352229cad86aed6a5e892c77c22ea74e022bf50fdb1acb2c"
+    },
+    {
+      "path": "results/cities/brusselscapital.xlsx",
+      "bytes": 1524462,
+      "sha256": "efad66d5761b8cfabd9d5aa7355f6789e79266dbae179a3ced55c9c543c2d522"
+    },
+    {
+      "path": "results/cities/buenos_aires.xlsx",
+      "bytes": 2074232,
+      "sha256": "cfeee6e36985dcb43dfc288d95333f6bcdf06b8625e372245edeef21d7dc7f3e"
+    },
+    {
+      "path": "results/cities/cairo.xlsx",
+      "bytes": 20382172,
+      "sha256": "b30c94df4d3564c00f4ab0cf6a2f01c43027662109fdaaa1ec4e2e3ccd71a1cd"
+    },
+    {
+      "path": "results/cities/chigago.xlsx",
+      "bytes": 15148543,
+      "sha256": "b762caa480d7cdc110104f7ce86258f4f61279ddfc7127c52d4c622014a04213"
+    },
+    {
+      "path": "results/cities/copenhagen.xlsx",
+      "bytes": 1097644,
+      "sha256": "f10b18e7b3e503377189b63b56906e9969470c4dee87360311b78ecd01027003"
+    },
+    {
+      "path": "results/cities/dubai.xlsx",
+      "bytes": 8163642,
+      "sha256": "6482b2759951156100bfed8022a4bfeb296428bdfdb3fb87f76086f3f8e3ba12"
+    },
+    {
+      "path": "results/cities/dublin.xlsx",
+      "bytes": 1328592,
+      "sha256": "0443cd9371efa7ecd562d6928c8d0dfd2225daad51d8aea0c8985665fb186f1c"
+    },
+    {
+      "path": "results/cities/frankfurt.xlsx",
+      "bytes": 1087704,
+      "sha256": "3d85d8376218e6e2c8650e9d817572e7d8bbe58ff4ecdf8ca7853d5f6f1b2ae6"
+    },
+    {
+      "path": "results/cities/fukuoka.xlsx",
+      "bytes": 33971484,
+      "sha256": "5a1ceca62eaeaa3c6c92bf855a730bccb6b8d50b8e499d086551d57b923d5786"
+    },
+    {
+      "path": "results/cities/geneva.xlsx",
+      "bytes": 206697,
+      "sha256": "a15ed6f676409939e0b3feb294c534c202f168b4d551f0546f15be2e9c3a0446"
+    },
+    {
+      "path": "results/cities/helsinki.xlsx",
+      "bytes": 1136625,
+      "sha256": "2fc8aa9d286ba87b5a020118373f20d1daf45fcb51311183520fa7380a884f9e"
+    },
+    {
+      "path": "results/cities/hong_kong.xlsx",
+      "bytes": 349106,
+      "sha256": "35d952b0f1f7a467a86c1d3c47fb9971840299ea6e7bfbdaa2a344fc0bd082e1"
+    },
+    {
+      "path": "results/cities/istanbul.xlsx",
+      "bytes": 30497211,
+      "sha256": "8a38d7004f5a5b7cb3d0a7ecc0e9aebb54c0990d7f69434160bb03ad303b3588"
+    },
+    {
+      "path": "results/cities/izmir.xlsx",
+      "bytes": 20804572,
+      "sha256": "75b4732b679057b5066c47a26434a9148b416770da6c7be382d6705fdca84f0f"
+    },
+    {
+      "path": "results/cities/jakarta.xlsx",
+      "bytes": 19775039,
+      "sha256": "4eb5fd5c1b211b6b389a689e6e512ab6f7a8c0ff5207f16037738065f774ff9c"
+    },
+    {
+      "path": "results/cities/juhansburg.xlsx",
+      "bytes": 13159655,
+      "sha256": "974bf6ee37d2da392a84b7bdafaa2c852e83e330109ba939167719a4e422b483"
+    },
+    {
+      "path": "results/cities/kuala_lumpur.xlsx",
+      "bytes": 2466118,
+      "sha256": "db9fddf3749b1225113e77ea86dd04ceb5b6152990830f286a6cc8ebad9a80c2"
+    },
+    {
+      "path": "results/cities/lasvegas.xlsx",
+      "bytes": 2642772,
+      "sha256": "2e1faae42ef016f2879d72eb639dfe8971ce7409747d9943b82098be13e21a29"
+    },
+    {
+      "path": "results/cities/london.xlsx",
+      "bytes": 19666497,
+      "sha256": "b7b593889d15ec5032179c26a26a8722d52cde37c4b7e951ff30a4a1bdc297fe"
+    },
+    {
+      "path": "results/cities/los_angeles.xlsx",
+      "bytes": 8344732,
+      "sha256": "3d59fb7483329be50b2561e70f885a6440845a52dd60b4ecd166ce53a9e6e02e"
+    },
+    {
+      "path": "results/cities/madrid.xlsx",
+      "bytes": 3558552,
+      "sha256": "3e60e1882649d153d86bd5be898f703a2a56c98c8d08805593ffb42deb956990"
+    },
+    {
+      "path": "results/cities/melbourne.xlsx",
+      "bytes": 31648044,
+      "sha256": "2c3cecc1be80d48399c7fb6eac74df8563cb573d600b5c882128b39123fccbeb"
+    },
+    {
+      "path": "results/cities/mexico_city.xlsx",
+      "bytes": 19549018,
+      "sha256": "57d5a25c1560c857c56fdea41a591cee2b79466c248091cb7ddf506f17cb278f"
+    },
+    {
+      "path": "results/cities/milan.xlsx",
+      "bytes": 1516401,
+      "sha256": "05012ddba02cab8acb970a3cb188668d5b5b06ba991d1b02e7a5d476f5e117c8"
+    },
+    {
+      "path": "results/cities/moscow.xlsx",
+      "bytes": 2041771,
+      "sha256": "dde4c13aac8eb279a3d88a48cf4d5d34ea01e2b0f244aa239e47a1f323a14574"
+    },
+    {
+      "path": "results/cities/mumbai.xlsx",
+      "bytes": 5047106,
+      "sha256": "cad898826ba6521c7d58531956f8b9e48379e32357312340d3592c0b6b29868a"
+    },
+    {
+      "path": "results/cities/newyork.xlsx",
+      "bytes": 8547698,
+      "sha256": "fbf156b130d01fdc4c454ba9cd36d1d2434514b94967af24ba8ac16ce0e38b81"
+    },
+    {
+      "path": "results/cities/osaka.xlsx",
+      "bytes": 39236583,
+      "sha256": "50e775e2bf711c7a21eebea1f7ede783e28cfc4d547f705263b0b7adb19814ee"
+    },
+    {
+      "path": "results/cities/ottawa.xlsx",
+      "bytes": 2632020,
+      "sha256": "4f01402559897c68c8c0bd6d0691eed7c90f021e17b3b73ca7b550641c6756f7"
+    },
+    {
+      "path": "results/cities/paris.xlsx",
+      "bytes": 1149921,
+      "sha256": "b43e7c0e02da6934adf51fc2ceca53e14d68df755fe1cc3c0fcb7f5244a8323d"
+    },
+    {
+      "path": "results/cities/rodos.xlsx",
+      "bytes": 910765,
+      "sha256": "968525448a839a811619a6c6ca5e9df284493d8953de5fbab54d33830817253d"
+    },
+    {
+      "path": "results/cities/san_francisco.xlsx",
+      "bytes": 1103193,
+      "sha256": "ec35d78c9add18308a065810aa34c1a4ce6e3c8c851af7f9f328ad4c597f256e"
+    },
+    {
+      "path": "results/cities/sao_paulo.xlsx",
+      "bytes": 19094228,
+      "sha256": "e2f6f8bcf7301a3fda4486b492f483a6bc7b069866e43738e7a94a7a7c83a269"
+    },
+    {
+      "path": "results/cities/seoul.xlsx",
+      "bytes": 10570290,
+      "sha256": "e4ae190744e8f9f0e54bf4e84fc07a1cf031a1e9e4401eaa9ed7bf5833c05ad0"
+    },
+    {
+      "path": "results/cities/shanghai.xlsx",
+      "bytes": 9708695,
+      "sha256": "5197cd7750ba013282e4d1c8d45c75863692e8f022576de595a7187d499407f4"
+    },
+    {
+      "path": "results/cities/singapur.xlsx",
+      "bytes": 2765131,
+      "sha256": "a6f93210b5734d46820ca7fce4363a8a901cc14b2f82aba1d413041be2490e65"
+    },
+    {
+      "path": "results/cities/stockholm.xlsx",
+      "bytes": 1556176,
+      "sha256": "660f977661ab89548003331c4f9b67158b884057401ef71f0a73dad489820b10"
+    },
+    {
+      "path": "results/cities/sydney.xlsx",
+      "bytes": 17466302,
+      "sha256": "4c581c51b3ad88077d7a4f80d78030d6d8ae35dbbeafd3f3a016ce098ea875b7"
+    },
+    {
+      "path": "results/cities/taipei.xlsx",
+      "bytes": 1415296,
+      "sha256": "b9af811151957910903e09c253c892a8e159840e263021c8b8efbb62260f4a17"
+    },
+    {
+      "path": "results/cities/tel_aviv.xlsx",
+      "bytes": 996531,
+      "sha256": "2f1557015e07d5165ef030bbc229f8e9b6ecb84ffa6b037c29bc8a0f0a5cdcba"
+    },
+    {
+      "path": "results/cities/tokyo.xlsx",
+      "bytes": 42765754,
+      "sha256": "4d21b6eedc477b4060c16536251ecd7bf2f18d6a405a56b0784bf5fe137ad061"
+    },
+    {
+      "path": "results/cities/toronto.xlsx",
+      "bytes": 4266317,
+      "sha256": "0576d4c0caf0c0c2c4d74611f20026f586f1c229aa18bd578e5a3d2042ed8c1b"
+    },
+    {
+      "path": "results/cities/vancouver.xlsx",
+      "bytes": 1179331,
+      "sha256": "b643467c53db303495d0c55290f25c2c6c78f4911046f373888e373dc1c53d66"
+    },
+    {
+      "path": "results/cities/vienna.xlsx",
+      "bytes": 2430403,
+      "sha256": "e27a9f14ebfd4f5df8fe2e84e699743b0560537fbdf76b35d0f9bcdcd2df62ba"
+    },
+    {
+      "path": "results/cities/washington.xlsx",
+      "bytes": 1524460,
+      "sha256": "6a7fc90c93579fd9968afb3de4c5499dad6a70ad7fe2b711ddbd52040c9c27b2"
+    },
+    {
+      "path": "results/cities/zurich.xlsx",
+      "bytes": 506192,
+      "sha256": "8e1623f4061b04a8e923a65d7cc21755a19345bc9b1f59835a4ee047426e94e2"
+    },
+    {
+      "path": "results/current_pattern_results.xlsx",
+      "bytes": 17126,
+      "sha256": "a8755b8bddee22bc08763ddb8738f5ffc78e9340ef0acf0043f6db348e04006d"
+    },
+    {
+      "path": "results/reproducibility_summary.xlsx",
+      "bytes": 444879,
+      "sha256": "9d6b808928f436dcd6a6494b23ebed0205db22a7036b179bc3113beb01d5f9b3"
+    },
+    {
+      "path": "results/supplementary_numerical_results.xlsx",
+      "bytes": 314518,
+      "sha256": "727dcd3f9d4026b0dd298243b91dbc773f2d00c59adcba2269936597eaac52db"
+    },
+    {
+      "path": "results/topology/amsterdam_edges.xlsx",
+      "bytes": 318772,
+      "sha256": "acbe56a811fb8f8b7dbbe1201176ff71f66a7d1a80f671d13081924d7c4fee58"
+    },
+    {
+      "path": "results/topology/ankara_edges.xlsx",
+      "bytes": 2715208,
+      "sha256": "e1d217b0927c507ec6641576bc0f2dbed05385b9327327c1dc7f679560cfdb7f"
+    },
+    {
+      "path": "results/topology/bangkok_edges.xlsx",
+      "bytes": 3410730,
+      "sha256": "00c0084d5686275d75cd990f1d29fd56c10ab6986bf966e46091f376ca4ba2f2"
+    },
+    {
+      "path": "results/topology/barcelona_edges.xlsx",
+      "bytes": 235573,
+      "sha256": "dad5f5b6e132d8682bda473bfa77848410e0cbcb663dcc8af97140fa7b71a4a7"
+    },
+    {
+      "path": "results/topology/beijing_edges.xlsx",
+      "bytes": 3744216,
+      "sha256": "77d629339d0ec348587c89fd4e5b2bb3ea1adb076c707310657fb6dd9336123c"
+    },
+    {
+      "path": "results/topology/berlin_edges.xlsx",
+      "bytes": 700352,
+      "sha256": "1a66f6e22042db6c2557065467270e4befe6a54f5a912e65e21c6be99bcfd099"
+    },
+    {
+      "path": "results/topology/boston_edges.xlsx",
+      "bytes": 322819,
+      "sha256": "8da977fcd771e56c72bf6c5774d811c5ed9d779fdb19e5164272c305b018a61b"
+    },
+    {
+      "path": "results/topology/brusselscapital_edges.xlsx",
+      "bytes": 328592,
+      "sha256": "aa9a6576fa5ab4774e16f1b117560fd7c52f4684babffa2d42f727e4b08ef9f3"
+    },
+    {
+      "path": "results/topology/buenos_aires_edges.xlsx",
+      "bytes": 506988,
+      "sha256": "c606bceda6b0c9348dcc8dd2f59b67ef46879f1266b3866e5a4365fe862036c8"
+    },
+    {
+      "path": "results/topology/cairo_edges.xlsx",
+      "bytes": 2974192,
+      "sha256": "7cf5a4a0f2ca62296f9cea19d535dfe7ebeaaef9deb98b989e19cad0c3345a78"
+    },
+    {
+      "path": "results/topology/chigago_edges.xlsx",
+      "bytes": 2397771,
+      "sha256": "a8f71af63243f0c019aa8966016660f91be59ec9347d921dc3671e89bca9bc22"
+    },
+    {
+      "path": "results/topology/copenhagen_edges.xlsx",
+      "bytes": 177374,
+      "sha256": "63ee42760ed9a08df6955394feb0051d10fc2cb651c5767f4eacc80c0d42c926"
+    },
+    {
+      "path": "results/topology/dubai_edges.xlsx",
+      "bytes": 1210541,
+      "sha256": "d4681a04a6dde4792439dc9c471db4dd2d59307e768840aafdddaac906ec7307"
+    },
+    {
+      "path": "results/topology/dublin_edges.xlsx",
+      "bytes": 240035,
+      "sha256": "b86c5332ab5e3e194554c9de501e73f73a19630b1daa3edec5ecf019d8558ef4"
+    },
+    {
+      "path": "results/topology/frankfurt_edges.xlsx",
+      "bytes": 228055,
+      "sha256": "3e188e841bfc0335d721d8f1703997fe5271afcefd76bb095636a495979f1b7e"
+    },
+    {
+      "path": "results/topology/fukuoka_edges.xlsx",
+      "bytes": 4957249,
+      "sha256": "1db65bfc287258d3adee29dc5d6e7540d7d993027897deeced3302818c118256"
+    },
+    {
+      "path": "results/topology/geneva_edges.xlsx",
+      "bytes": 48925,
+      "sha256": "dd10a65882f074988cd0f9032fe833bd49ac8b7632bf743a3752a90f9c47901a"
+    },
+    {
+      "path": "results/topology/helsinki_edges.xlsx",
+      "bytes": 227739,
+      "sha256": "f007ccc60023c3bb9d7c57dd3e7fbf7bcacd1aeba974bb18dd5107c9e160cd43"
+    },
+    {
+      "path": "results/topology/hong_kong_edges.xlsx",
+      "bytes": 78547,
+      "sha256": "a681f958792efeb2c11dd97ccd9f7d924c883a70d12a234b8307556dde168f99"
+    },
+    {
+      "path": "results/topology/istanbul_edges.xlsx",
+      "bytes": 4615024,
+      "sha256": "bb6a945228004f5de3c699e3fca2e6e65965d675ab5d80b1a5fccee57788667f"
+    },
+    {
+      "path": "results/topology/izmir_edges.xlsx",
+      "bytes": 3055891,
+      "sha256": "a3269191483d722f9889081aabfdfa249c92d30e2d49266dfac59523190bac78"
+    },
+    {
+      "path": "results/topology/jakarta_edges.xlsx",
+      "bytes": 2675981,
+      "sha256": "fe7e5fa1292743687ce5a4b86d4abae288516337c29e20bdcee39828b7b2eb3c"
+    },
+    {
+      "path": "results/topology/juhansburg_edges.xlsx",
+      "bytes": 1861375,
+      "sha256": "a307f13f89b3a3ebe26d5aaa11b4b781a447c48b1508fa4291429984db4965e0"
+    },
+    {
+      "path": "results/topology/kuala_lumpur_edges.xlsx",
+      "bytes": 499045,
+      "sha256": "63088246f513aeabef537d079f6a7c5205b2432eaf52d1d4c59f547c4af12ea4"
+    },
+    {
+      "path": "results/topology/lasvegas_edges.xlsx",
+      "bytes": 502290,
+      "sha256": "9c5772902f14852e632f95d508d4bb8fe2d449cdeb5a330530bc388273aa9dd6"
+    },
+    {
+      "path": "results/topology/london_edges.xlsx",
+      "bytes": 2623700,
+      "sha256": "fa571e0b7119c12acbbf655e999ac7ce8fa96a351ba4f5765966f83ddf840f86"
+    },
+    {
+      "path": "results/topology/los_angeles_edges.xlsx",
+      "bytes": 1275475,
+      "sha256": "142db50ebeace5a762e4b7c98731c1c097ddc7666e8ee12a433c18301a9d5d76"
+    },
+    {
+      "path": "results/topology/madrid_edges.xlsx",
+      "bytes": 754401,
+      "sha256": "869305d299eb3a54e76870d49405580cf0c855c881e85f461f9db45462404ae4"
+    },
+    {
+      "path": "results/topology/melbourne_edges.xlsx",
+      "bytes": 4445322,
+      "sha256": "bc6873b5791f3857b63462efd59bf602c1fe2b1d4c92ac65bac364e78a17da47"
+    },
+    {
+      "path": "results/topology/mexico_city_edges.xlsx",
+      "bytes": 2777829,
+      "sha256": "525c1e278fae367763899ce20fa9625d0d5b1abe464316d1285468e1d9833cd3"
+    },
+    {
+      "path": "results/topology/milan_edges.xlsx",
+      "bytes": 342041,
+      "sha256": "b1e2ba8ed1490986da9f42158bc7259562072d96fe9397bb1b55504251df6402"
+    },
+    {
+      "path": "results/topology/moscow_edges.xlsx",
+      "bytes": 451141,
+      "sha256": "45158294aca0fdd054b53105b7587aa97b0df6ae1c1a088dee3cc3b080781edb"
+    },
+    {
+      "path": "results/topology/mumbai_edges.xlsx",
+      "bytes": 750408,
+      "sha256": "1e1ad98fd588f40ae481a34f718f1e7fbefb36f9247b2d8722ce0346cdd54d70"
+    },
+    {
+      "path": "results/topology/newyork_edges.xlsx",
+      "bytes": 1483148,
+      "sha256": "89e4d7b46c11e59bbfe47520e9ec47775c7df1a28ae782b3caa9d327a5540b54"
+    },
+    {
+      "path": "results/topology/osaka_edges.xlsx",
+      "bytes": 5655704,
+      "sha256": "903bde1b528c0e7abd650fd8eb44974f0a43c493366ed40076541ccf92d78db2"
+    },
+    {
+      "path": "results/topology/ottawa_edges.xlsx",
+      "bytes": 551285,
+      "sha256": "66cc0d876c3c970c239fcfd0063221afc3491a5a8d9f33d80d15c962c4599eeb"
+    },
+    {
+      "path": "results/topology/paris_edges.xlsx",
+      "bytes": 259180,
+      "sha256": "2c930078e28d06ca40c2a28efec5b9673f22e8502076d7e9af0a52da0145e47b"
+    },
+    {
+      "path": "results/topology/rodos_edges.xlsx",
+      "bytes": 181134,
+      "sha256": "8f257576263a01c21ddf6042fe26de5c153bf4bde5805962e9ef595494958361"
+    },
+    {
+      "path": "results/topology/san_francisco_edges.xlsx",
+      "bytes": 261355,
+      "sha256": "a427976327522b614b5b7f366eba636a29f12719f1bdff2ce36181687761df28"
+    },
+    {
+      "path": "results/topology/sao_paulo_edges.xlsx",
+      "bytes": 2859401,
+      "sha256": "f8df3538293cf92088c3a31d5ab509b2afd4abbf8e4b2038d8bf2625cb500b0c"
+    },
+    {
+      "path": "results/topology/seoul_edges.xlsx",
+      "bytes": 1608994,
+      "sha256": "633de572dba8e93c4b4ecfdece42a78a61999c71bc25134b1c80400c3a921ed8"
+    },
+    {
+      "path": "results/topology/shanghai_edges.xlsx",
+      "bytes": 1478310,
+      "sha256": "c0e788ebb99a7f8803498843da45954b953a46e5cd1d2270bf79cee4a4685f53"
+    },
+    {
+      "path": "results/topology/singapur_edges.xlsx",
+      "bytes": 592204,
+      "sha256": "e71c42abf3f9bb9b51072b1c22a1d94b8be9681686584065357262c7cb93aaec"
+    },
+    {
+      "path": "results/topology/stockholm_edges.xlsx",
+      "bytes": 301072,
+      "sha256": "613e3e59a052e2053ae6b9bde31d5b03f078c74679d8d7228ffd7b206dac7039"
+    },
+    {
+      "path": "results/topology/sydney_edges.xlsx",
+      "bytes": 2406699,
+      "sha256": "7d445bef3156b044d446e4e0a3a465927802ba0d52be1ed2bcdbfc749fd07e49"
+    },
+    {
+      "path": "results/topology/taipei_edges.xlsx",
+      "bytes": 300591,
+      "sha256": "b8816048d5c9a402731122073580d4e8867450ae7d99234f0bf2147fb3f6517d"
+    },
+    {
+      "path": "results/topology/tel_aviv_edges.xlsx",
+      "bytes": 163993,
+      "sha256": "4fb4ba7eb94d0c73f775e3316d74faa90281997e25a9420137215b067e128f56"
+    },
+    {
+      "path": "results/topology/tokyo_edges.xlsx",
+      "bytes": 6579878,
+      "sha256": "3d68e40d8699ac2c20acac795203b4ea460f26a5f76bb974e3b6e5de781fedbf"
+    },
+    {
+      "path": "results/topology/toronto_edges.xlsx",
+      "bytes": 641923,
+      "sha256": "a6c8b3463471f95f649283a5574d6ef58d5bd1f5a424555b0e758c6c36a20d3c"
+    },
+    {
+      "path": "results/topology/vancouver_edges.xlsx",
+      "bytes": 209501,
+      "sha256": "0e7861d68409624e5c725094730706884be0a8d1eeebf2f0b4966e9aedb0cd55"
+    },
+    {
+      "path": "results/topology/vienna_edges.xlsx",
+      "bytes": 396275,
+      "sha256": "20c3590862a4424f1fba70308bcbe761034b5e80b540000dfea59507c1c0698f"
+    },
+    {
+      "path": "results/topology/washington_edges.xlsx",
+      "bytes": 272610,
+      "sha256": "a42b3a7e2c8ce8576828d06cc2f56c2aac97c8e753a9cfe2dd167731b9f8f4d0"
+    },
+    {
+      "path": "results/topology/zurich_edges.xlsx",
+      "bytes": 111422,
+      "sha256": "cb90f270de79f0d33805a7993e3736764dbaf65dab2b3e0ab53b5b880f9d0d6e"
+    }
+  ]
+}

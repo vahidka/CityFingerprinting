@@ -1,0 +1,3393 @@
+{
+  "schema_version": 1,
+  "raw_sources_bundled": false,
+  "boundary_geometry_bundled": false,
+  "places": [
+    {
+      "slug": "amsterdam",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 271110,
+      "boundary_name": "Amsterdam, North Holland, Netherlands",
+      "archived_boundary_geometry_sha256": "df3d0878d234cd36b8f19bdaeb9c0dc921343fb79ee032448be5b54b6ad2af1e",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-01-31T05:17:39Z"
+      ],
+      "source_hash": "e03635bbba188f9a59a638ef67ba18a27d629708752467131963d52b2b77f56a",
+      "boundary_file_hash": "112ced9e20a6171240926a36e5455227c1e01970838c286d30ec8e55a0520ac2",
+      "raw_tiles": [
+        {
+          "filename": "87069a92a3d914d163d7980d7ba92c7766578137.json",
+          "sha256": "29a7d415a501cd39d9fd72aba0d8f8502c84fc0f3c1135b37989904076582958",
+          "reported_timestamp": "2022-01-31T05:17:39Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "ankara",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 223422,
+      "boundary_name": "Ankara, Central Anatolia Region, Turkey",
+      "archived_boundary_geometry_sha256": "7d12729e2bb65a35330babeddce5a586605573fd6e02cab95647bd9431c3d368",
+      "requested_snapshot": "2026-10-24T22:35:26Z",
+      "reported_source_dates": [
+        "2026-10-24T22:35:26Z",
+        "2026-10-24T22:53:50Z",
+        "2026-10-24T22:54:50Z",
+        "2026-10-24T22:59:02Z",
+        "2026-10-24T23:00:06Z",
+        "2026-10-24T23:01:03Z",
+        "2026-10-24T23:02:04Z",
+        "2026-10-24T23:03:06Z",
+        "2026-10-24T23:04:06Z",
+        "2026-10-25T07:45:20Z",
+        "2026-10-25T07:46:21Z",
+        "2026-10-25T07:47:20Z",
+        "2026-10-25T07:48:20Z",
+        "2026-10-25T07:49:21Z",
+        "2026-10-25T07:50:21Z",
+        "2026-10-25T07:51:21Z",
+        "2026-10-25T07:52:21Z",
+        "2026-10-25T07:53:24Z",
+        "2026-10-25T07:54:25Z",
+        "2026-10-25T07:55:30Z",
+        "2026-10-25T07:56:31Z",
+        "2026-10-25T07:57:35Z",
+        "2026-10-25T07:58:35Z",
+        "2026-10-25T07:59:36Z",
+        "2026-10-25T08:00:36Z",
+        "2026-10-25T08:01:35Z",
+        "2026-10-25T08:02:34Z",
+        "2026-10-25T08:03:34Z",
+        "2026-10-25T08:04:34Z",
+        "2026-10-25T08:05:35Z",
+        "2026-10-25T08:06:35Z",
+        "2026-10-25T08:07:36Z",
+        "2026-10-25T08:08:35Z",
+        "2026-10-25T08:09:36Z",
+        "2026-10-25T08:10:36Z",
+        "2026-10-25T08:11:37Z"
+      ],
+      "source_hash": "f02bb0802ca10e88d1b3f0ca48063860b523b189a3e65a354cf7b9b1102d911b",
+      "boundary_file_hash": "59988b82267a8d41597f9d61e6f300863be4d469ceee87714cc8f9be03b92f59",
+      "raw_tiles": [
+        {
+          "filename": "roads_00_00.json",
+          "sha256": "251d7fd0c5b3f0b9012b552adda3351296ee028c7672cedd98216926559ae768",
+          "reported_timestamp": "2026-10-24T22:53:50Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_01.json",
+          "sha256": "2ab93ab26ca48529d6efd85a01788143b22389b3d0b1e15dc9746430b5a9d4d1",
+          "reported_timestamp": "2026-10-24T22:54:50Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_02.json",
+          "sha256": "73509accc2c285873634ae381e2f6928a3ae6a60b68296246518674768857428",
+          "reported_timestamp": "2026-10-24T22:59:02Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_03.json",
+          "sha256": "e723097da274e6d4b3890d18052b13a74d878e1f37f2db43c3d4d1978fd778d5",
+          "reported_timestamp": "2026-10-24T23:00:06Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_04.json",
+          "sha256": "41945b1ddb8195380ee6e71513982762d6cdbb508c4830935ee6350cb76a3ead",
+          "reported_timestamp": "2026-10-24T23:01:03Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_05.json",
+          "sha256": "efb6ffffb1f1d193464d738b20e998157c59446dd26506361366306a39a35893",
+          "reported_timestamp": "2026-10-24T23:01:03Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_06.json",
+          "sha256": "1d39c4a8d4141c7b0e0c12143dc73582d2e6ebcdc3b1459ecd9e17607db773ee",
+          "reported_timestamp": "2026-10-24T23:02:04Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_07.json",
+          "sha256": "948393464cc76e4ac9272462190c7f85ab1df4c4856620f1d1f1c994579dfdcc",
+          "reported_timestamp": "2026-10-24T23:02:04Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_08.json",
+          "sha256": "0489f370f316435a3ecc926830b48470e4e5f329f92da0596ac908d62cc610a4",
+          "reported_timestamp": "2026-10-24T23:03:06Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_00.json",
+          "sha256": "b69e19ca0f8044e6dab14d60ee7c32da403262c1b04cb9a11bad401fccef85c0",
+          "reported_timestamp": "2026-10-24T23:04:06Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_01.json",
+          "sha256": "7f0e1194718c33fc6e4a2c17892afa29cd69cd77b7baf57227f32274d45aabe9",
+          "reported_timestamp": "2026-10-24T22:35:26Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_02.json",
+          "sha256": "089a8e00008871976a09842cc8c57df408eef60a302d54f3662a658e9f4211c5",
+          "reported_timestamp": "2026-10-25T07:45:20Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_03.json",
+          "sha256": "fc099e14d14729c2749d35bf4da04ff2bd72ee807d7637be7451f652ec3e033a",
+          "reported_timestamp": "2026-10-25T07:45:20Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_04.json",
+          "sha256": "98616e8ba4374b998cab8a1ea0afdab2411d08a768dc9ed4a65ca425cd9402aa",
+          "reported_timestamp": "2026-10-25T07:46:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_05.json",
+          "sha256": "17e42fa38433af1e77e4e92cd9ef7930855dfb2df266f0068b5647e284937e3f",
+          "reported_timestamp": "2026-10-25T07:46:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_06.json",
+          "sha256": "b05b667d9e1cb8693e87c6a4410d5e5325036df844804f964c288ed9cf463ff3",
+          "reported_timestamp": "2026-10-25T07:47:20Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_07.json",
+          "sha256": "2089357a286e96c5d99e893592db3aa06c5d0f7a066765e9f4c43bd2b44669a4",
+          "reported_timestamp": "2026-10-25T07:47:20Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_08.json",
+          "sha256": "da1a9878fd0433c9743ec7b9fd463de839f2309c15f2732a0b2cfaf96824bda9",
+          "reported_timestamp": "2026-10-25T07:48:20Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_00.json",
+          "sha256": "7f0e1194718c33fc6e4a2c17892afa29cd69cd77b7baf57227f32274d45aabe9",
+          "reported_timestamp": "2026-10-24T22:35:26Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_01.json",
+          "sha256": "7f0e1194718c33fc6e4a2c17892afa29cd69cd77b7baf57227f32274d45aabe9",
+          "reported_timestamp": "2026-10-24T22:35:26Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_02.json",
+          "sha256": "7f0e1194718c33fc6e4a2c17892afa29cd69cd77b7baf57227f32274d45aabe9",
+          "reported_timestamp": "2026-10-24T22:35:26Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_03.json",
+          "sha256": "3b8cbb426066755c13d5fea510ed7ae0a484c53bd48dd5e7cb8554a65a4032a2",
+          "reported_timestamp": "2026-10-25T07:49:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_04.json",
+          "sha256": "c0f711bd8810e8aa6135dfc7e442070d7cae4d9339063b0b5f7422d07349437a",
+          "reported_timestamp": "2026-10-25T07:49:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_05.json",
+          "sha256": "8dd3730e3d48166d6a61a5e3d3a1fdb930021b7ff829a8c3244a7839a4b79602",
+          "reported_timestamp": "2026-10-25T07:49:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_06.json",
+          "sha256": "a441bf63462dd85b5b45c6c9041012bd69476c45c081b157481976191270ab96",
+          "reported_timestamp": "2026-10-25T07:50:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_07.json",
+          "sha256": "28c2d2423f929eac91f77c40be0650a5097d5868f08182d84abc31c6d469f571",
+          "reported_timestamp": "2026-10-25T07:50:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_08.json",
+          "sha256": "0c98b07ee162f4349a7477245e8885b8d34105d72a2f8616e1ebcffaa663eb7e",
+          "reported_timestamp": "2026-10-25T07:51:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_00.json",
+          "sha256": "7f0e1194718c33fc6e4a2c17892afa29cd69cd77b7baf57227f32274d45aabe9",
+          "reported_timestamp": "2026-10-24T22:35:26Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_01.json",
+          "sha256": "7f0e1194718c33fc6e4a2c17892afa29cd69cd77b7baf57227f32274d45aabe9",
+          "reported_timestamp": "2026-10-24T22:35:26Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_02.json",
+          "sha256": "e47dc62cd99dded2ceda5b023c466c4b167152c7fb210039346fb20d48923304",
+          "reported_timestamp": "2026-10-25T07:52:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_03.json",
+          "sha256": "98dae3868f886f9f3311b75ab76b42783dc9dac5601c0717924df736c1c73b86",
+          "reported_timestamp": "2026-10-25T07:52:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_04.json",
+          "sha256": "cbb53deb37756de231a93f177ee7a4e076113c19c71a749214661c95d2bd0d00",
+          "reported_timestamp": "2026-10-25T07:53:24Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_05.json",
+          "sha256": "260f63020f6ef372db73fd1aafc68b64a068207312558b896ea02595aca2f8a4",
+          "reported_timestamp": "2026-10-25T07:53:24Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_06.json",
+          "sha256": "f879f4d89f57c0fa9a278ac2c803a921869fe4e42541fbeeda1a6f4b8e60d121",
+          "reported_timestamp": "2026-10-25T07:53:24Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_07.json",
+          "sha256": "5bf960bef6d0d8630a84a8d69988a7d118132c4710a2e349303a781420c6a8e4",
+          "reported_timestamp": "2026-10-25T07:54:25Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_08.json",
+          "sha256": "7f0e1194718c33fc6e4a2c17892afa29cd69cd77b7baf57227f32274d45aabe9",
+          "reported_timestamp": "2026-10-24T22:35:26Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_00.json",
+          "sha256": "7f0e1194718c33fc6e4a2c17892afa29cd69cd77b7baf57227f32274d45aabe9",
+          "reported_timestamp": "2026-10-24T22:35:26Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_01.json",
+          "sha256": "7f0e1194718c33fc6e4a2c17892afa29cd69cd77b7baf57227f32274d45aabe9",
+          "reported_timestamp": "2026-10-24T22:35:26Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_02.json",
+          "sha256": "175b06878416e94c9e92a136f04f9ba888b7e9eaeb0954af539ce480f291f245",
+          "reported_timestamp": "2026-10-25T07:54:25Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_03.json",
+          "sha256": "7bd5bc13900267fbcc90e7de525e0640a6c7b37c94642813855f8b50f5c054c0",
+          "reported_timestamp": "2026-10-25T07:55:30Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_04.json",
+          "sha256": "2af1f0060914d7c19b11c477eae0f3f82c40fc38285d9395f1091637ba3e3565",
+          "reported_timestamp": "2026-10-25T07:55:30Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_05.json",
+          "sha256": "ab0ec6e11c8934e97ced1c92bfc8afb72f786254912b1c148fba1abcf26fd5d8",
+          "reported_timestamp": "2026-10-25T07:56:31Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_06.json",
+          "sha256": "7818fe9cd853d6dcd8d96b4a789288b1125847f92ff35264723c7a04ac26e65c",
+          "reported_timestamp": "2026-10-25T07:56:31Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_07.json",
+          "sha256": "b4637e65a897d2362d1f12898d7ec52a22124a89fa2f3d9bde4d46a71306bfed",
+          "reported_timestamp": "2026-10-25T07:57:35Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_08.json",
+          "sha256": "7f0e1194718c33fc6e4a2c17892afa29cd69cd77b7baf57227f32274d45aabe9",
+          "reported_timestamp": "2026-10-24T22:35:26Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_00.json",
+          "sha256": "acbf53c7890d4de3d233a2ebd756d6f5e376bdbbca8758d4b0c77e2da7060dc8",
+          "reported_timestamp": "2026-10-25T07:57:35Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_01.json",
+          "sha256": "b9380882375399eab40f740a160586dec73a0a2e6d82aeb9b4e73c2235e8c99c",
+          "reported_timestamp": "2026-10-25T07:58:35Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_02.json",
+          "sha256": "44591f678288c2db53c3057eff78327c18c5b07d20082e1e2ba83e2e92af6f6d",
+          "reported_timestamp": "2026-10-25T07:58:35Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_03.json",
+          "sha256": "981b3a8c8dd5c89e46edf1fc7e9de103c3ad9637ced534758b5449204b36360f",
+          "reported_timestamp": "2026-10-25T07:59:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_04.json",
+          "sha256": "475f1f4c66a788184b13bb62839a1cafab172cf648960549a2b6a4744846bb7f",
+          "reported_timestamp": "2026-10-25T08:00:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_05.json",
+          "sha256": "bc6545372ca290664cd0ead899c7399addef13621a3118a7fd7e0dd71ecac7c8",
+          "reported_timestamp": "2026-10-25T08:01:35Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_06.json",
+          "sha256": "0fa79f6e10103dd480cf59d3bdfaa1aded19c61bc463d15daf885132df49aae5",
+          "reported_timestamp": "2026-10-25T08:02:34Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_07.json",
+          "sha256": "4babdac91fe92ab570d18a8b0246d4811412774b70c336547f9e7583974d3ec1",
+          "reported_timestamp": "2026-10-25T08:02:34Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_08.json",
+          "sha256": "d7c25797b73635f1098da31a8000be593c54829853a5200f0c5c5be3e6e17140",
+          "reported_timestamp": "2026-10-25T08:03:34Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_06_00.json",
+          "sha256": "fb33350fb6eb9c51c421c0c0d32eff9408ef6a068bddd42d01ba284fd25bf233",
+          "reported_timestamp": "2026-10-25T08:04:34Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_06_01.json",
+          "sha256": "bb35afdeb3a2a22bdf86f6753a47f67a01885a1d48222b5e71d8b092b3a5ee3f",
+          "reported_timestamp": "2026-10-25T08:04:34Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_06_02.json",
+          "sha256": "2ea425d1e636946c81fc75b57f075f2ad0ac312737b18c06e5460dc532148278",
+          "reported_timestamp": "2026-10-25T08:05:35Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_06_03.json",
+          "sha256": "b662c80887829e688d42c4ef8e8a9863d02449451258852514bf65a1c077a713",
+          "reported_timestamp": "2026-10-25T08:05:35Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_06_04.json",
+          "sha256": "40dce3002ff73c5a5fd3172e715ee2bbb2a36c3e4ca58973b0526a57785428f6",
+          "reported_timestamp": "2026-10-25T08:06:35Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_06_05.json",
+          "sha256": "992cf1560b1cb5c108479badb4f1623559e9d3be06d09e1c0996a8cfb9fffbea",
+          "reported_timestamp": "2026-10-25T08:07:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_06_06.json",
+          "sha256": "b9af5dff56616fd9c81449139d1933192af6b486beadfc9bcbb53c1a19ea1909",
+          "reported_timestamp": "2026-10-25T08:08:35Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_06_07.json",
+          "sha256": "f99a2d1f339dac58f35225551f8a66d7bd8d16c3e13e8ba29677d28b929962d8",
+          "reported_timestamp": "2026-10-25T08:08:35Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_06_08.json",
+          "sha256": "30edbcef6fbf59911ae0cac548f663be7d6c1c927e650fd8d649a2f59db53bd2",
+          "reported_timestamp": "2026-10-25T08:09:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_07_00.json",
+          "sha256": "7f0e1194718c33fc6e4a2c17892afa29cd69cd77b7baf57227f32274d45aabe9",
+          "reported_timestamp": "2026-10-24T22:35:26Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_07_01.json",
+          "sha256": "7f0e1194718c33fc6e4a2c17892afa29cd69cd77b7baf57227f32274d45aabe9",
+          "reported_timestamp": "2026-10-24T22:35:26Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_07_02.json",
+          "sha256": "7f0e1194718c33fc6e4a2c17892afa29cd69cd77b7baf57227f32274d45aabe9",
+          "reported_timestamp": "2026-10-24T22:35:26Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_07_03.json",
+          "sha256": "0172a3ac50ce8c08638e042543e44ab480f96f750b4179dc7c057c897daff40a",
+          "reported_timestamp": "2026-10-25T08:09:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_07_04.json",
+          "sha256": "d08b684961eecc132aa9dbf1fcac0d133d7c402e7776c9b6dc05c1191f611cd3",
+          "reported_timestamp": "2026-10-25T08:10:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_07_05.json",
+          "sha256": "2352a0cca7174709674ccac3979d457ecbd5873ad8f1366b55e3d9afba9ace58",
+          "reported_timestamp": "2026-10-25T08:11:37Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_07_06.json",
+          "sha256": "4da5e37ae6f07701781e8cc8ea3e6cfc76bf477c4d7f3c89881c90f42622edbd",
+          "reported_timestamp": "2026-10-25T08:11:37Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_07_07.json",
+          "sha256": "7f0e1194718c33fc6e4a2c17892afa29cd69cd77b7baf57227f32274d45aabe9",
+          "reported_timestamp": "2026-10-24T22:35:26Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_07_08.json",
+          "sha256": "7f0e1194718c33fc6e4a2c17892afa29cd69cd77b7baf57227f32274d45aabe9",
+          "reported_timestamp": "2026-10-24T22:35:26Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "bangkok",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 92277,
+      "boundary_name": "Bangkok, Thailand",
+      "archived_boundary_geometry_sha256": "eca05740ce6625f8746a99a31e383fd1c6025ee63d73a40d60dfa37a43bb32e7",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-23T08:47:33Z"
+      ],
+      "source_hash": "730d10c7f6107d364615883e17c0071f9f5e2315af5a7a02bae9afd0dc734f21",
+      "boundary_file_hash": "f600d0ce801854070400e03ead4a0e7b5272499a209982809d19ca22d0052ba8",
+      "raw_tiles": [
+        {
+          "filename": "ede84e106f22f82a1e3a377d5da6cac71a97d5b8.json",
+          "sha256": "d778967d825e5e50948e725ad07895d59a91e30641e9984c86ba7b32a20701d3",
+          "reported_timestamp": "2022-02-23T08:47:33Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "barcelona",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 347950,
+      "boundary_name": "Barcelona, Barcelonès, Barcelona, Catalonia, 08001, Spain",
+      "archived_boundary_geometry_sha256": "c36f1a45af1cf3de93c5efd215f83bbea15035c242ce162095b803d4f1458404",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-15T19:56:13Z"
+      ],
+      "source_hash": "550844984a61df6a82b55367ebf540db7c1e70d71ae7a90f3a2366c08b6e2498",
+      "boundary_file_hash": "72f4832d389fdb92f222c3652393a1c35806b8aeb56256d74d535c76afeb72e7",
+      "raw_tiles": [
+        {
+          "filename": "48081a2045aeb6228f20a3c497a5dd563b4d70c2.json",
+          "sha256": "899802a9df884daba6e8250a9b618dc8b7ba71118c198c074922fb000f40ed99",
+          "reported_timestamp": "2022-02-15T19:56:13Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "beijing",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 912940,
+      "boundary_name": "Beijing, China",
+      "archived_boundary_geometry_sha256": "9486fa2e8e4af141a23676c46ac88717220067c41593160b01d7a602b829baf5",
+      "requested_snapshot": "2026-10-25T07:00:29Z",
+      "reported_source_dates": [
+        "2026-06-01T08:52:28Z",
+        "2026-10-25T07:00:29Z",
+        "2026-10-25T07:19:51Z",
+        "2026-10-25T07:22:51Z",
+        "2026-10-25T07:23:51Z",
+        "2026-10-25T07:24:51Z",
+        "2026-10-25T07:25:51Z",
+        "2026-10-25T07:26:56Z",
+        "2026-10-25T07:30:02Z",
+        "2026-10-25T07:34:06Z",
+        "2026-10-25T07:35:05Z",
+        "2026-10-25T07:36:06Z",
+        "2026-10-25T07:37:06Z",
+        "2026-10-25T07:38:05Z",
+        "2026-10-25T07:39:10Z",
+        "2026-10-25T07:40:15Z",
+        "2026-10-25T07:41:17Z",
+        "2026-10-25T07:42:21Z",
+        "2026-10-25T07:43:20Z",
+        "2026-10-25T07:44:19Z"
+      ],
+      "source_hash": "2fd270418081800f6913b3fcad37af4ea285710389319235fec2ddd38c03e25d",
+      "boundary_file_hash": "7b534fd43e258ac9d4571315c10304b761cf4e35ba11cdfc394d3fbc93c75619",
+      "raw_tiles": [
+        {
+          "filename": "roads_00_00.json",
+          "sha256": "c233192af5ff29a1a2575eddc3af4e6dfb8c0c7ae5009d7d2f6f21cfe046846a",
+          "reported_timestamp": "2026-10-25T07:00:29Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_01.json",
+          "sha256": "c233192af5ff29a1a2575eddc3af4e6dfb8c0c7ae5009d7d2f6f21cfe046846a",
+          "reported_timestamp": "2026-10-25T07:00:29Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_02.json",
+          "sha256": "c233192af5ff29a1a2575eddc3af4e6dfb8c0c7ae5009d7d2f6f21cfe046846a",
+          "reported_timestamp": "2026-10-25T07:00:29Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_03.json",
+          "sha256": "c233192af5ff29a1a2575eddc3af4e6dfb8c0c7ae5009d7d2f6f21cfe046846a",
+          "reported_timestamp": "2026-10-25T07:00:29Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_04.json",
+          "sha256": "c233192af5ff29a1a2575eddc3af4e6dfb8c0c7ae5009d7d2f6f21cfe046846a",
+          "reported_timestamp": "2026-10-25T07:00:29Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_05.json",
+          "sha256": "c233192af5ff29a1a2575eddc3af4e6dfb8c0c7ae5009d7d2f6f21cfe046846a",
+          "reported_timestamp": "2026-10-25T07:00:29Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_06.json",
+          "sha256": "3f3d2762cf13aea169c47e7b345b7984f36d9ebe4597596a1dbe3b0c964bde8c",
+          "reported_timestamp": "2026-10-25T07:19:51Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_00.json",
+          "sha256": "65317c053a098490d911871ad3c162d8e8692fafe430c4dc771dd2f6f158e9d9",
+          "reported_timestamp": "2026-10-25T07:19:51Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_01.json",
+          "sha256": "5ce65224514a54b7cfca5c2ed149ccfa15ff140f790296a0b120111d06f8b776",
+          "reported_timestamp": "2026-10-25T07:22:51Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_02.json",
+          "sha256": "25f0f4ad766e612f8c1eded775de722be963c2aab700ad9324168d3346b34b19",
+          "reported_timestamp": "2026-10-25T07:23:51Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_03.json",
+          "sha256": "ab8ce5da0570b6df8f8685eee2c2aa39f5fce27bf816dcd7b7d9090a047034e9",
+          "reported_timestamp": "2026-10-25T07:23:51Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_04.json",
+          "sha256": "c9609576f5ea452938e5de7ccdabf10a264ca7023e41eb607bb9862c53e9c869",
+          "reported_timestamp": "2026-10-25T07:24:51Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_05.json",
+          "sha256": "c233192af5ff29a1a2575eddc3af4e6dfb8c0c7ae5009d7d2f6f21cfe046846a",
+          "reported_timestamp": "2026-10-25T07:00:29Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_06.json",
+          "sha256": "c233192af5ff29a1a2575eddc3af4e6dfb8c0c7ae5009d7d2f6f21cfe046846a",
+          "reported_timestamp": "2026-10-25T07:00:29Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_00.json",
+          "sha256": "34767fa11e6d6372b795a6e630fa765672d194a822ffa597bce1d7848d7abf79",
+          "reported_timestamp": "2026-10-25T07:24:51Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_01.json",
+          "sha256": "4b0c53282aa89512b2fd314258a04a020f5135b894f5ae6da80336b10ecaf085",
+          "reported_timestamp": "2026-10-25T07:25:51Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_02.json",
+          "sha256": "8b4155dcc963a278b7f6d428e94de2bdfad878a267e0fde3d0e9dc3c949f7929",
+          "reported_timestamp": "2026-10-25T07:25:51Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_03.json",
+          "sha256": "c5428ab6cb4cee6ea6a7a25f9285876a80462cf0405b558243a85b770b303ff5",
+          "reported_timestamp": "2026-10-25T07:26:56Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_04.json",
+          "sha256": "2fae63234928dd304abf31d944b1617322d2dc6c95588d3ecab8c3ecdd719b99",
+          "reported_timestamp": "2026-10-25T07:30:02Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_05.json",
+          "sha256": "c233192af5ff29a1a2575eddc3af4e6dfb8c0c7ae5009d7d2f6f21cfe046846a",
+          "reported_timestamp": "2026-10-25T07:00:29Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_06.json",
+          "sha256": "c233192af5ff29a1a2575eddc3af4e6dfb8c0c7ae5009d7d2f6f21cfe046846a",
+          "reported_timestamp": "2026-10-25T07:00:29Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_00.json",
+          "sha256": "46c16db31cb60ceea592bbb858ac39c7b8129643803a4525129c1634e82bff23",
+          "reported_timestamp": "2026-06-01T08:52:28Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_01.json",
+          "sha256": "8534fbb1616e80ce3cfaa9070f62a007ed57f833d7d511e06447be8f6feb7753",
+          "reported_timestamp": "2026-10-25T07:34:06Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_02.json",
+          "sha256": "dde78c25cc0c3e821f01dd7925a4c814c0910b6afa4a3dbbaaaa042f0dee44b0",
+          "reported_timestamp": "2026-10-25T07:34:06Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_03.json",
+          "sha256": "70fc3e17f0eaff07b13a790d15577506d227064818151aa0445b910e97dc40c1",
+          "reported_timestamp": "2026-10-25T07:34:06Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_04.json",
+          "sha256": "5ce8da0496f6aad3f0b5e04c5e4c5c7eb6e55ecb8570ffc2eeffbbe53c164fd8",
+          "reported_timestamp": "2026-10-25T07:35:05Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_05.json",
+          "sha256": "b07f9d6b260fa3a6d19c4e00e53b95072ec20ee1dc5af19c9611648625a47ddc",
+          "reported_timestamp": "2026-10-25T07:36:06Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_06.json",
+          "sha256": "c233192af5ff29a1a2575eddc3af4e6dfb8c0c7ae5009d7d2f6f21cfe046846a",
+          "reported_timestamp": "2026-10-25T07:00:29Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_00.json",
+          "sha256": "cb98d03ee8d85d742747b50b7d28d4d257d840615866b254725b47e85b2419af",
+          "reported_timestamp": "2026-10-25T07:36:06Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_01.json",
+          "sha256": "95b41936057bfe89824cbd24bef103b1e9f265b7707f7ef7957cc13983b29bbf",
+          "reported_timestamp": "2026-10-25T07:37:06Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_02.json",
+          "sha256": "f3fc3ac6d80c21631e663079f604aa199de20fbbb570623551956102cde6d318",
+          "reported_timestamp": "2026-10-25T07:37:06Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_03.json",
+          "sha256": "76321e6c61ec9217ed3ed99bbc62f3ec9f316af6947b5e8cbce4ed008ec17b1f",
+          "reported_timestamp": "2026-10-25T07:38:05Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_04.json",
+          "sha256": "c94edfc689ad7212d1b9f708700662458b873c84c81b393276cf49ca79054214",
+          "reported_timestamp": "2026-10-25T07:39:10Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_05.json",
+          "sha256": "f7602f35d5b587d5a1a2fc34f6caf23892a112c50d9f9245818ea46dbc21ca64",
+          "reported_timestamp": "2026-10-25T07:39:10Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_06.json",
+          "sha256": "c233192af5ff29a1a2575eddc3af4e6dfb8c0c7ae5009d7d2f6f21cfe046846a",
+          "reported_timestamp": "2026-10-25T07:00:29Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_00.json",
+          "sha256": "8a82c92b97565adc62679f48337944f76e2c3ca233f913c2f8ad0b4694f6369c",
+          "reported_timestamp": "2026-10-25T07:40:15Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_01.json",
+          "sha256": "7319a6aa281469f628678b8a741c1d3a4ca3a9f32f07cdadf53f8eb1d449f3d3",
+          "reported_timestamp": "2026-10-25T07:40:15Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_02.json",
+          "sha256": "806c3a89a01986f32bcc0b4732e506224d067faede448c962805b8f74284b395",
+          "reported_timestamp": "2026-10-25T07:41:17Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_03.json",
+          "sha256": "052d3acc0b3fed529f207aacb1a30faa5f62ce646dc4a5372e202463561e9ec2",
+          "reported_timestamp": "2026-10-25T07:41:17Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_04.json",
+          "sha256": "04a8ac6c2e41d8375be3dc95539046de782bd30edd4fd14c62082430bcd2661e",
+          "reported_timestamp": "2026-10-25T07:42:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_05.json",
+          "sha256": "64d2c5724512e8eb68af7616a89cdfe860e10cbdb833d1868d611b627c457787",
+          "reported_timestamp": "2026-10-25T07:42:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_06.json",
+          "sha256": "730ac232445b1eb66a4b70d62479280c7a5205e5486a04f5eacd98b1f22253e4",
+          "reported_timestamp": "2026-10-25T07:43:20Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_06_00.json",
+          "sha256": "c233192af5ff29a1a2575eddc3af4e6dfb8c0c7ae5009d7d2f6f21cfe046846a",
+          "reported_timestamp": "2026-10-25T07:00:29Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_06_01.json",
+          "sha256": "c233192af5ff29a1a2575eddc3af4e6dfb8c0c7ae5009d7d2f6f21cfe046846a",
+          "reported_timestamp": "2026-10-25T07:00:29Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_06_02.json",
+          "sha256": "524bd976faf63d73a9a33de7cdd8477352916c9285eaae470635bca11493855c",
+          "reported_timestamp": "2026-10-25T07:43:20Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_06_03.json",
+          "sha256": "af880bb5933f0dff00c62502854a682738afcada6de4268add3939105c0561d3",
+          "reported_timestamp": "2026-10-25T07:44:19Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_06_04.json",
+          "sha256": "80db9cdb0b863473ee213deb7ab573ce45129c8b04817e8b972dfba2bc009c9e",
+          "reported_timestamp": "2026-10-25T07:44:19Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_06_05.json",
+          "sha256": "c233192af5ff29a1a2575eddc3af4e6dfb8c0c7ae5009d7d2f6f21cfe046846a",
+          "reported_timestamp": "2026-10-25T07:00:29Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_06_06.json",
+          "sha256": "c233192af5ff29a1a2575eddc3af4e6dfb8c0c7ae5009d7d2f6f21cfe046846a",
+          "reported_timestamp": "2026-10-25T07:00:29Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "berlin",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 62422,
+      "boundary_name": "Berlin, Germany",
+      "archived_boundary_geometry_sha256": "8cb7c631d038f31bb15fd95047d361c080f212d40a2e060afdffcd4203a26f7e",
+      "requested_snapshot": "2026-10-24T21:29:38Z",
+      "reported_source_dates": [
+        "2026-10-24T22:47:51Z",
+        "2026-10-24T22:50:50Z",
+        "2026-10-24T22:51:51Z",
+        "2026-10-24T22:52:49Z"
+      ],
+      "source_hash": "74899ebfb35ce3f49adf2f964db6f48fe03a7f38f290a095b2b526b8aae77754",
+      "boundary_file_hash": "d21eb5946d6a1e3102f56241cb8779b38025fd29829af99627fe86dfb2600a63",
+      "raw_tiles": [
+        {
+          "filename": "roads_00_00.json",
+          "sha256": "feb657666885ce0e310aade761026f856e147ca3a67b4774798a5c5f3835af7e",
+          "reported_timestamp": "2026-10-24T22:47:51Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_01.json",
+          "sha256": "f0d0f664f609b81e840296126a535e9057fed8a939b58401fbbd6e41a37f56ec",
+          "reported_timestamp": "2026-10-24T22:50:50Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_00.json",
+          "sha256": "bf7d8a866b437750db182f10ea3ff672f17eef16545117b90c06336f58f4debe",
+          "reported_timestamp": "2026-10-24T22:51:51Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_01.json",
+          "sha256": "a20a1a9278d6d2a0d334d234bb38aedf8eeb3ad0975d44c214133218e74513e5",
+          "reported_timestamp": "2026-10-24T22:52:49Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "boston",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 2298154,
+      "boundary_name": "Suffolk County, Massachusetts, United States",
+      "archived_boundary_geometry_sha256": "eae3fe41a1c8af59f36cc75a345e524490a50961b4cf773516425ef5698beee5",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-19T06:50:09Z"
+      ],
+      "source_hash": "f2f8a9dbc07f3faab53a13702467f8e5158cb3732ed313b8678986c4d5e7dcdc",
+      "boundary_file_hash": "5431e006259f0706dd6f3651083eddd919820ff1c1ce1c859dca5b9efa24a82c",
+      "raw_tiles": [
+        {
+          "filename": "61496e709ea7cac301f3774396d6ecdb67922380.json",
+          "sha256": "91bfe9695d1aee359295c1f95e576b288f8ccb5a6396bc71816766385ddfe46c",
+          "reported_timestamp": "2022-02-19T06:50:09Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "brusselscapital",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 54094,
+      "boundary_name": "Brussels-Capital, Belgium",
+      "archived_boundary_geometry_sha256": "1957754005d5ded1bb5b002a67d17ba15c4f2d4382b2fd8887de6d9553297769",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-18T09:14:25Z"
+      ],
+      "source_hash": "5cd4258f7bf731564c590ae74bea1d87ae7036148d14e407762c875c81b900dd",
+      "boundary_file_hash": "f3d5705c66bab5265f4947f1325cdbc24323a8e381a65ac497e25959f2f99320",
+      "raw_tiles": [
+        {
+          "filename": "80b0fa2626fbc7184f30414a55ede6699bd02159.json",
+          "sha256": "fe4b2dadff5e6931d0cc9fe77553bf6c1ada364e904b3fc5acef78fcdd97731e",
+          "reported_timestamp": "2022-02-18T09:14:25Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "buenos_aires",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 1224652,
+      "boundary_name": "Buenos Aires, Comuna 1, Autonomous City of Buenos Aires, Argentina",
+      "archived_boundary_geometry_sha256": "b3736f3e2015ac1b9ad6a72890c1f7551605d7f439e43401f8af65ec5384eb28",
+      "requested_snapshot": "2026-10-25T05:49:58Z",
+      "reported_source_dates": [
+        "2026-10-25T06:09:33Z"
+      ],
+      "source_hash": "067608b774ab0c1fe67bb0e4ae1db5759a532a85fd4a0fe606be409677a08d2a",
+      "boundary_file_hash": "c2a101dea6eea6b0b8cd87407f93722417df6d65d2a511e17bc706eb696f5cca",
+      "raw_tiles": [
+        {
+          "filename": "roads_00_00.json",
+          "sha256": "75325b24657ff77fb497d148b8fc835977dd7fa29b8f7ac60b5bb0954785d857",
+          "reported_timestamp": "2026-10-25T06:09:33Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "cairo",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 5466227,
+      "boundary_name": "Cairo, Egypt",
+      "archived_boundary_geometry_sha256": "437ed253ecf3e5b52efb44526c4116005000a34cddc50812e3e78ee9a197947f",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-04-27T20:07:03Z",
+        "2022-04-27T20:08:10Z",
+        "2022-04-27T20:09:11Z"
+      ],
+      "source_hash": "26c9ac0ae524b719a2063b1a02e7dfab862804b1e44eabdd52c17dadac6ddd71",
+      "boundary_file_hash": "801ae8d99cde58b627bdd4f04cebe3c1712650e26b27c076cb3b7a96f6ad7c0f",
+      "raw_tiles": [
+        {
+          "filename": "122a433109ed08f4865d06054d086b6be0a86c4e.json",
+          "sha256": "1a45fac3fc0749f18475ed63695b80c4b7613a508a83f5cf538b4be29ad6421b",
+          "reported_timestamp": "2022-04-27T20:07:03Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "72ad0cd0a91a33644daa85ccd577cacc708c54f8.json",
+          "sha256": "53a42556569d5283292827e6053d15541c16a0641a0e4e814bdb7c8e8070504d",
+          "reported_timestamp": "2022-04-27T20:08:10Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "e1dfd4666ac855eea247fc931a360aff1e160515.json",
+          "sha256": "0a605f0d0ef6f8ba439478c08a356747772b57bf9661b3720efbd2e945e38e7a",
+          "reported_timestamp": "2022-04-27T20:07:03Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "f4f8db2a957a979e6d8d4da19b7ce08a18feebe9.json",
+          "sha256": "149ef0f6a04887c61a60f2b94537a7da1d05283e882f8ba89a8194bde6797723",
+          "reported_timestamp": "2022-04-27T20:09:11Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "chigago",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 122576,
+      "boundary_name": "Cook County, Illinois, United States",
+      "archived_boundary_geometry_sha256": "3f65236ba4cd4714a9abe269330068b9c26a1b009e9b0a69cd6df98ec992fc0e",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-01-10T06:15:59Z",
+        "2022-01-10T06:17:01Z"
+      ],
+      "source_hash": "b6aa51243835387acbb61e060975443b51f94e971e60675f4dfa487bfb2b1ac3",
+      "boundary_file_hash": "3552ba554e63176d1316a6d8e73fef29d0b40224da53eaa7081f024523575549",
+      "raw_tiles": [
+        {
+          "filename": "2e43f7dd91055fb33cc76845850efdabac742bfc.json",
+          "sha256": "695d9eac2ce6fd1f9aa7bbb323aa56619aa1d4cb1accd3fdc2c66f3ea314ef48",
+          "reported_timestamp": "2022-01-10T06:15:59Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "bd88bfd082feae69a8754b977af535c966c02806.json",
+          "sha256": "6358864d29723923d5855a641e916997df4cc0c6f09e96d1d94c7f3faa6fb9ff",
+          "reported_timestamp": "2022-01-10T06:17:01Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "c38157b4cecb154724a03c44fab7e73a982b1670.json",
+          "sha256": "53cff66135f8635e5c152d881a57b769d04406c31f794fadc0747db628dcba1b",
+          "reported_timestamp": "2022-01-10T06:15:59Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "d1a3cf9289693bb1ebc126b05ad2bd2529a11277.json",
+          "sha256": "c5498ac9cd65f6f8859d48a8c3b688a53789133ce9644524dcc39bc590338c04",
+          "reported_timestamp": "2022-01-10T06:17:01Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "copenhagen",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 2192363,
+      "boundary_name": "Copenhagen Municipality, Capital Region of Denmark, Denmark",
+      "archived_boundary_geometry_sha256": "3f1e7b9703a3af95082873e2e128b3ca44f7e800a230b530d4445cf4272ee770",
+      "requested_snapshot": "2026-10-24T21:29:06Z",
+      "reported_source_dates": [
+        "2026-10-24T21:29:06Z"
+      ],
+      "source_hash": "8f980f28381fa5baae9a69e20e6eef2e8d468521b56ed57f82e0a4229ea32fb1",
+      "boundary_file_hash": "3b93fa0b732c4ff5086fffaabb4e71edb9cbe8fe6d06c6fab8bc744c7de87e12",
+      "raw_tiles": [
+        {
+          "filename": "roads_00_00.json",
+          "sha256": "a3b1c665eb1b6e61973a345dce48b051b4d8fcc356bfda5402087f555a97232c",
+          "reported_timestamp": "2026-10-24T21:29:06Z",
+          "server_replication_timestamp": "2026-12-02T21:21:44Z"
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "dubai",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 3766483,
+      "boundary_name": "Dubai, United Arab Emirates",
+      "archived_boundary_geometry_sha256": "3af8e863be572dfaa25988bd619c5b90931c0399c60d231f2b44b944ba2f7da6",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-09T09:37:00Z",
+        "2022-02-09T09:38:01Z",
+        "2022-02-09T09:39:02Z",
+        "2022-02-09T09:40:03Z"
+      ],
+      "source_hash": "18ee3b11c9a0a0f3547c70464f37fb8a600577640fd934c67853e23610763d5b",
+      "boundary_file_hash": "5d450f61c95b44fd384f23e7f78295993be7d7f471493afc9d7556bf72a70af3",
+      "raw_tiles": [
+        {
+          "filename": "17994baaeac7c35ffd7ca76c3c57e4afa2c78a8a.json",
+          "sha256": "c4adbdc37b323207057d9bde98d4c24f9e60dc4d87353936b1f91eac277d22c4",
+          "reported_timestamp": "2022-02-09T09:37:00Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "29eb10e94e6ba0b507aaebcbab9e0a9d6e437e0e.json",
+          "sha256": "03c25307a94ede8dcb1bbd483a9e469827996c2ea72482cf43d519911e333574",
+          "reported_timestamp": "2022-02-09T09:37:00Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "2d82f061bd628f951aa107924bad52c5115e9a19.json",
+          "sha256": "5313d5528961e6eb61332e44cde67368cfe3ba0832c808319dfb62838af3b23b",
+          "reported_timestamp": "2022-02-09T09:40:03Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "48638d34099b5e3340e26aaa57b314e24848f267.json",
+          "sha256": "24e067c0980e2ab19ba7ffac4400408c46bf72f3465520b4bd2bff38d862638f",
+          "reported_timestamp": "2022-02-09T09:40:03Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "68e0f89d6ca2bbc194f90684a65cb8e329a64d75.json",
+          "sha256": "e6a4309a2b28d2d23e96be1910838a5bb371bbec643aadfbd64e296a238f587a",
+          "reported_timestamp": "2022-02-09T09:39:02Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "9a08f6597fa0b9c01ffbe2f7a0cef2c956f35fca.json",
+          "sha256": "4bb3749c7f3313a7213e5b2a545b98d5cce05a7f1a07991dd6f8a192ccd0694b",
+          "reported_timestamp": "2022-02-09T09:40:03Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "9a45fd217c41261308dabb9a286d2a4f34ceadef.json",
+          "sha256": "1320eb7580e9e4aa1c6ed22d982923e1bcd039a56fc242cf92042c614689aa4a",
+          "reported_timestamp": "2022-02-09T09:40:03Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "aeb535fae6fdb6adab61a209b458417c2046ba88.json",
+          "sha256": "8c167e8f977698dd939a3f73fede5db31b0ce753279b4bd269e39559d79d2964",
+          "reported_timestamp": "2022-02-09T09:39:02Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "cf54be4728f3b77e54e0a2b18956cff2972d9e99.json",
+          "sha256": "c5b534c665d1ca2f253349f7d3fdc53253064f7991f2b02e6b631bfe8cf65918",
+          "reported_timestamp": "2022-02-09T09:37:00Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "f03db68d6106b8e445f88cdd3f680f2317499e2f.json",
+          "sha256": "901869c735a99e18931e7fffcc6ea137f1f70a9125234eaa176390662a722963",
+          "reported_timestamp": "2022-02-09T09:38:01Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "dublin",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 1109531,
+      "boundary_name": "Dublin, Dublin 1, Leinster, Ireland",
+      "archived_boundary_geometry_sha256": "20d2a4a48119d00c47869b4cc1e422154aa38a81a8ba313e77f361d7e6eaea6d",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-19T08:00:13Z"
+      ],
+      "source_hash": "bf326c46069914df8c967f9bbc3014d719467be175c74096860890dd8e3daf9e",
+      "boundary_file_hash": "9feb1b0fb282681422f6520e4b4c6562135faa2ad36e45d61505ff2e11791ba5",
+      "raw_tiles": [
+        {
+          "filename": "a67678276b480add77a83d9c1fa4db76e13eaf77.json",
+          "sha256": "cf68614bfca904791cf51f46d73f1b46ed799dcf7eaf7fc632cede4f7c5b1049",
+          "reported_timestamp": "2022-02-19T08:00:13Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "frankfurt",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 62400,
+      "boundary_name": "Frankfurt, Hesse, Germany",
+      "archived_boundary_geometry_sha256": "2309b6d47aaf15cdbbd4679bac1b397a08d6d1fb60ac50f67eb2053c2615fb74",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-18T13:53:24Z"
+      ],
+      "source_hash": "a7a0f9a101c80898c4a2c6394e43027a7b4e5383cce154f3a014f9f075d0a29b",
+      "boundary_file_hash": "6ac8d47a66667ef325ee013febf0d63da12b80533494c0ac116f765c889b6d00",
+      "raw_tiles": [
+        {
+          "filename": "d8bc59fa85ba88a0892a175e9d19e2b72079e144.json",
+          "sha256": "97288428c372f974a08918fbe54a32db2ca071a93da65ace4b775edf43c6e01b",
+          "reported_timestamp": "2022-02-18T13:53:24Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "fukuoka",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 1553735,
+      "boundary_name": "Fukuoka Prefecture, Japan",
+      "archived_boundary_geometry_sha256": "b9c9661d2abbac50a59300a5f13ba862cf2a471aa08894e1499b4b4642f13076",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-04-10T17:47:11Z",
+        "2022-04-10T17:48:09Z",
+        "2022-04-10T17:49:08Z",
+        "2022-04-10T17:50:10Z"
+      ],
+      "source_hash": "6e9e7be76a88181530a0f79fbcfed279b11c896ff3479158e07625dd92601229",
+      "boundary_file_hash": "ac591245a2f525e17c29b43a7b6c691d1e35cb684ac377ccdc3adebe96f5eb51",
+      "raw_tiles": [
+        {
+          "filename": "0d93a6f9ae63e0bf98f8d145dd0562a893f6dfad.json",
+          "sha256": "b35f8ed7ea0b6e95f68e9cde066c0f44d7559478a36dbcd54f0d77b98108307e",
+          "reported_timestamp": "2022-04-10T17:50:10Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "0dd4db2f9040527db7aa63ec6b9fa5ff180fd290.json",
+          "sha256": "277e24563016e021459be5cc78f6a307c041e058ec84d29456f472c33d539c13",
+          "reported_timestamp": "2022-04-10T17:49:08Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "1b1dc9360a070ca573eb79fbe5da3bde14717ce3.json",
+          "sha256": "b87ce5b6ca26aab5a18a2609e6fca3ff4bff1520d93f8a6842f6389184818cf1",
+          "reported_timestamp": "2022-04-10T17:50:10Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "6e4a47ec5be578155048f83c2838403be0ca0d7d.json",
+          "sha256": "b65ac05c74ddd1824e601cb50f87c694484bf1ca5cd410ec00aaf0738bacb84a",
+          "reported_timestamp": "2022-04-10T17:49:08Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "74563bbd92a3454469b238fded1ecd542a1c94de.json",
+          "sha256": "c38e1ed7777747cca6993959f3fc032aa14988452e2db8715303b54c7129da88",
+          "reported_timestamp": "2022-04-10T17:50:10Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "925c21b7af90c442be627b02c373af9335fdda52.json",
+          "sha256": "495461a9ccd0a750a0d2c64c66a0a383c88383b1e837147015c176616c83db75",
+          "reported_timestamp": "2022-04-10T17:48:09Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "9e9aaa5577f3eafafeff47a9d3fdc8145444b611.json",
+          "sha256": "d310c0a3e55532ac0fa7b96c6c8ab081c50b4598d3c41f4b5f74d0e12784a92a",
+          "reported_timestamp": "2022-04-10T17:47:11Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "d0cf455cc0e40f49c3ee055ee194143df5611373.json",
+          "sha256": "f15142a600f8452e91cf4fe01ca6578ed3a0a9dfb043b77009697721a0ea6e60",
+          "reported_timestamp": "2022-04-10T17:49:08Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "d29e4eeb481f4ef06959ae1a65dec977095598a1.json",
+          "sha256": "e77834af9dc08f188466640106a1dd852002a498a37ba78490a90e7734c12bdf",
+          "reported_timestamp": "2022-04-10T17:49:08Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "f327811fa3ec9109003db340dca0510273faaf8c.json",
+          "sha256": "3fb5445bdbbdf7e9556eaad36dcc290acd8109abfb1eb714ec04f18896a2c7ec",
+          "reported_timestamp": "2022-04-10T17:48:09Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "geneva",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 1685488,
+      "boundary_name": "Geneva, Switzerland",
+      "archived_boundary_geometry_sha256": "194e7286b55dceb15bc6f7170121ccba6eb5b49eb8669477f68d433acc0bff33",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-19T15:01:15Z"
+      ],
+      "source_hash": "a51318acae94267a420d0e1a2a69286e1431d51ab0bb94c993fb7d0d7f7c19f9",
+      "boundary_file_hash": "bdc95ef6f2102d9df8de776ef585dbcbeddc164b1d5e83e97a40be3e0f528ed7",
+      "raw_tiles": [
+        {
+          "filename": "4d6ef21af350c604d6487d826774d0c5e29bb625.json",
+          "sha256": "5da52e57bc80e3c513edb5e5064423e377be93a3c04261f5a2a981a18e0d8f4d",
+          "reported_timestamp": "2022-02-19T15:01:15Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "helsinki",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 34914,
+      "boundary_name": "Helsinki, Helsinki sub-region, Uusimaa, Southern Finland, Mainland Finland, Finland",
+      "archived_boundary_geometry_sha256": "251b65916fd0a0f981c6a87143531b3a29f328ccf27fff6f9a1c73d90d51ca38",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-19T14:28:46Z"
+      ],
+      "source_hash": "7a24bc94f1940663ce00f4c0c9be5e2ff8d85627a4a64035ec9bd5be7714a2cf",
+      "boundary_file_hash": "788d599870d941bb4744607088796cce3df020ec55d0b8002c51d852f61f9526",
+      "raw_tiles": [
+        {
+          "filename": "dd5f2496d00b23e76fe0abe456daf1db680aef26.json",
+          "sha256": "491a0938f9606ede65e05919620f79d2c8c4ea52430b76b7d256c4527166f0c2",
+          "reported_timestamp": "2022-02-19T14:28:46Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "hong_kong",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 10264792,
+      "boundary_name": "Hong Kong Island, Hong Kong, China",
+      "archived_boundary_geometry_sha256": "88edfb07b3b46043ef7ad73fdefc6a1b5e70a69507901cd4769cc34ff388d889",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-09T09:24:52Z"
+      ],
+      "source_hash": "77e8e9ec062582032b9e9c7222599fc29b0d5ed772593f461ab39731ebab9f58",
+      "boundary_file_hash": "37bf071b7e18d17f162c0524937fa6c94202bcb13f36f70dbdb468d4e6402f0b",
+      "raw_tiles": [
+        {
+          "filename": "61f5c3c1d0528f1c6c29d74a4c6ddb720175335c.json",
+          "sha256": "a79d7293032d200ba6b1a4666711b806e31029c2841b2e2311fd6baca61b3a60",
+          "reported_timestamp": "2022-02-09T09:24:52Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "istanbul",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 223474,
+      "boundary_name": "Istanbul, Marmara Region, Turkey",
+      "archived_boundary_geometry_sha256": "a0a844f58ab7b93f80d98530b9d2da609a2aaa0a6df496b872d5d1624fa07d0b",
+      "requested_snapshot": "2026-10-25T06:45:47Z",
+      "reported_source_dates": [
+        "2026-10-25T06:45:47Z",
+        "2026-10-25T07:04:36Z",
+        "2026-10-25T07:05:35Z",
+        "2026-10-25T07:06:36Z",
+        "2026-10-25T07:07:36Z",
+        "2026-10-25T07:08:36Z",
+        "2026-10-25T07:09:36Z",
+        "2026-10-25T07:10:41Z",
+        "2026-10-25T07:11:45Z",
+        "2026-10-25T07:12:47Z",
+        "2026-10-25T07:13:51Z",
+        "2026-10-25T07:14:51Z",
+        "2026-10-25T07:15:51Z",
+        "2026-10-25T07:16:51Z",
+        "2026-10-25T07:18:51Z"
+      ],
+      "source_hash": "c721f3ea3b7ecea0bdbfffc47234862a89dde74e0e95d3f1a2f2cb1dd118668c",
+      "boundary_file_hash": "eb3a0ae6a61a1031294a1e5cc83bd37ec4dc4a00bdd2348430973eccd5dd4786",
+      "raw_tiles": [
+        {
+          "filename": "roads_00_00.json",
+          "sha256": "3a150f81c974c23309b1075d81fbc7c555d75b94a090e92faeef13cf6e3badc2",
+          "reported_timestamp": "2026-10-25T07:04:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_01.json",
+          "sha256": "f44bacb2bf1442885aad98a390ad4a49a6f9ba0cc93ec04a2b3fde380968e79c",
+          "reported_timestamp": "2026-10-25T07:05:35Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_02.json",
+          "sha256": "767b8108e316eb96fd5793747ad8b652feb4d6f9c7be7bbb435199b6dfcb0393",
+          "reported_timestamp": "2026-10-25T07:05:35Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_03.json",
+          "sha256": "f986a07598580a32fbd04579cca9e9bc0243302441f752723915bcb4be568797",
+          "reported_timestamp": "2026-10-25T07:06:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_04.json",
+          "sha256": "5fa055b058fbfb12ae6c811161223e0599ac532e6d3bc8ca19d9c121da267080",
+          "reported_timestamp": "2026-10-25T07:06:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_05.json",
+          "sha256": "93ff67a5fd94830e93ae4a43155dcc898e6471ace52c003cabae22c5b34ea614",
+          "reported_timestamp": "2026-10-25T07:07:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_00.json",
+          "sha256": "71758a3d678af124ef87f004646161f5b996279b94304215c5e576e431ab23e7",
+          "reported_timestamp": "2026-10-25T07:07:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_01.json",
+          "sha256": "8fc03f0255e115129fb25acfdd63bf0843c36611f780f8143629ab852de3d504",
+          "reported_timestamp": "2026-10-25T07:08:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_02.json",
+          "sha256": "eb0e6ba6c6e87a33733088689777df79ab87b06571f5defa0aee0ff9b728b649",
+          "reported_timestamp": "2026-10-25T07:09:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_03.json",
+          "sha256": "ff77f4b48521ba4aab148165a41826eb454375ac38fb51ac5258ea8f1c534a7d",
+          "reported_timestamp": "2026-10-25T07:09:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_04.json",
+          "sha256": "ba234e314461bfb6308b3d64c753179998d12a5516a6197be43674be39d8a357",
+          "reported_timestamp": "2026-10-25T07:10:41Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_05.json",
+          "sha256": "253bdfea3ace6799cbaea8d0486002c633ce6f5dea7dd18e7078525dbce9e466",
+          "reported_timestamp": "2026-10-25T07:10:41Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_00.json",
+          "sha256": "81b6608f7d4a3e8788c7a5327335c84c9ae417f84f0035a3eb8bf4d8dec2483b",
+          "reported_timestamp": "2026-10-25T07:11:45Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_01.json",
+          "sha256": "18c095a9d56b0e3924c2711667ba805d7ad5ff554eb6f695724ea24d6d773759",
+          "reported_timestamp": "2026-10-25T07:12:47Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_02.json",
+          "sha256": "1c905f1a6452c96e811e3b513ffbda93247f44268fdbcaea2ef0406c83414db2",
+          "reported_timestamp": "2026-10-25T07:12:47Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_03.json",
+          "sha256": "f5941596f4de135ce3f275432cf85a0c20c6090d6bd590acc8399af35354dcf0",
+          "reported_timestamp": "2026-10-25T07:12:47Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_04.json",
+          "sha256": "670e4163027e7951983c79c35c981f0a894c2c809ca7673bb9fd6183089ec3e2",
+          "reported_timestamp": "2026-10-25T07:13:51Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_05.json",
+          "sha256": "885dc4dc75deb2771bf9cafceb1fe1c6ffd3b2c3f00d4494317ca2a478442a91",
+          "reported_timestamp": "2026-10-25T07:14:51Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_00.json",
+          "sha256": "0e3dbefd676a205715c8d41c373fe9b173384507732e3dbdbb4e1d0b500a317a",
+          "reported_timestamp": "2026-10-25T07:15:51Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_01.json",
+          "sha256": "7ab3463837cf2aed8cbe3459bc06848992bac76ed29aa5cfa55f769a13cea096",
+          "reported_timestamp": "2026-10-25T07:15:51Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_02.json",
+          "sha256": "cc575329fc77f37c8b795adf7a467656d52912999d5ef06c216e6024ecafa73b",
+          "reported_timestamp": "2026-10-25T07:16:51Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_03.json",
+          "sha256": "0697225ed88bf184015a52a90131958600bb348ec3e19ee8925194ef8f27532a",
+          "reported_timestamp": "2026-10-25T07:18:51Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_04.json",
+          "sha256": "4fece9764b7f8bb3364f2d2955af3836d4a2038a01b335fb18ac464de3e84883",
+          "reported_timestamp": "2026-10-25T06:45:47Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_05.json",
+          "sha256": "4fece9764b7f8bb3364f2d2955af3836d4a2038a01b335fb18ac464de3e84883",
+          "reported_timestamp": "2026-10-25T06:45:47Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "izmir",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 223167,
+      "boundary_name": "Izmir, Aegean Region, Turkey",
+      "archived_boundary_geometry_sha256": "3d8e9074d70c5d5ac0f77707a37a556e208dd013b23e4a4d1a4b0a37bcf8310b",
+      "requested_snapshot": "2026-10-25T06:14:14Z",
+      "reported_source_dates": [
+        "2026-05-31T22:37:44Z",
+        "2026-06-01T08:52:28Z",
+        "2026-10-25T06:14:14Z",
+        "2026-10-25T06:32:56Z",
+        "2026-10-25T06:33:56Z",
+        "2026-10-25T06:34:58Z",
+        "2026-10-25T06:40:06Z",
+        "2026-10-25T06:41:05Z",
+        "2026-10-25T06:45:06Z",
+        "2026-10-25T06:46:11Z",
+        "2026-10-25T06:47:16Z",
+        "2026-10-25T06:50:20Z",
+        "2026-10-25T06:51:21Z",
+        "2026-10-25T06:52:20Z",
+        "2026-10-25T06:53:21Z",
+        "2026-10-25T06:54:21Z",
+        "2026-10-25T06:55:21Z",
+        "2026-10-25T06:56:21Z",
+        "2026-10-25T06:57:26Z",
+        "2026-10-25T06:58:28Z",
+        "2026-10-25T06:59:31Z",
+        "2026-10-25T07:04:36Z"
+      ],
+      "source_hash": "fe88c9db86cd62d642280e48e30c6de383b3a4fa8a51e24bd807a0985ebd9ba6",
+      "boundary_file_hash": "e64ead607f8277be93cb7820d1009917238766cf6698ee132287a977eebdd669",
+      "raw_tiles": [
+        {
+          "filename": "roads_00_00.json",
+          "sha256": "f5a69b42c52aa2f842c2787a91119b28a369c9736a34b2bb7cc6ece057f350cc",
+          "reported_timestamp": "2026-10-25T06:32:56Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_01.json",
+          "sha256": "a3c26683751931f30f79a63db82f09c948d7a00ed68305e5f21f3ede6cb99912",
+          "reported_timestamp": "2026-10-25T06:33:56Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_02.json",
+          "sha256": "c121c44512c063ec6fe7bffaeb2ff3a376a93756cca19231b8f317d16ea4bf6f",
+          "reported_timestamp": "2026-10-25T06:34:58Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_03.json",
+          "sha256": "c55cea56ee92f7c07f4552273d0509eec4661b2b2c0cca1c106707412acd551a",
+          "reported_timestamp": "2026-05-31T22:37:44Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_04.json",
+          "sha256": "2951afa4c8b39a762ce7385a26314d8b1775c46390dadec6755df9d725498dbf",
+          "reported_timestamp": "2026-10-25T06:40:06Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_05.json",
+          "sha256": "acbb4e71c14341bbdb1bbd18f207b727f498c44121910ccbd3a5580f76f131f5",
+          "reported_timestamp": "2026-10-25T06:41:05Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_06.json",
+          "sha256": "b0a24471ba64058ecb94720d4143e0f66fcb4af673dc9aec3121b6c898eda83e",
+          "reported_timestamp": "2026-10-25T06:41:05Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_00.json",
+          "sha256": "220600506cad55bf2f27e7a0ca813a4950347033cec6aefdd1a5ebbdf46c58af",
+          "reported_timestamp": "2026-06-01T08:52:28Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_01.json",
+          "sha256": "4b787161c26a5d3aa36367dcdbe6d322816fc9c15f33fb19195dfe1693807728",
+          "reported_timestamp": "2026-10-25T06:45:06Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_02.json",
+          "sha256": "eccb9947dc130a03e4fbd2de941bea6c40624448d4d694f483335cf03b5aac0d",
+          "reported_timestamp": "2026-10-25T06:46:11Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_03.json",
+          "sha256": "2a338d28023324e2c9f7f6d03bda83a33a3137d44fca66003410454260e07fc7",
+          "reported_timestamp": "2026-10-25T06:46:11Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_04.json",
+          "sha256": "930f54cff521de348604215a14e196b987a58c6680e71133e38b9d93a61d7433",
+          "reported_timestamp": "2026-10-25T06:47:16Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_05.json",
+          "sha256": "4c31e8d97439a31ff6a55e0f459a308146aa9725a8fe74f96b8ec6505374252f",
+          "reported_timestamp": "2026-10-25T06:47:16Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_06.json",
+          "sha256": "22ad68b94dd95f2b4a0ed8c94b28d9d007aca5a11a63d3b2277302a5df2c486c",
+          "reported_timestamp": "2026-10-25T06:50:20Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_00.json",
+          "sha256": "6e60ad03e24af611dbb9e14747c5c72bd588bc2fd9135fa0163f34cbd60e68cd",
+          "reported_timestamp": "2026-10-25T06:51:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_01.json",
+          "sha256": "8ad2c1f395b61db6cf7b3cbde7f7183a25998b22755f24d1337c513257f6aa63",
+          "reported_timestamp": "2026-10-25T06:51:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_02.json",
+          "sha256": "d49d62683be25d25f1436e52d6af482ac8b51263f499bff7f36e8910fe88b1e6",
+          "reported_timestamp": "2026-10-25T06:52:20Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_03.json",
+          "sha256": "3aed00604a06fa473e3fc1739a17c4982cfa8bd229a2a14e41aa8ad93739d619",
+          "reported_timestamp": "2026-10-25T06:52:20Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_04.json",
+          "sha256": "1a507dfa092b05e4b83bbede3405b2d87995331adda0087b4e6748bde336d833",
+          "reported_timestamp": "2026-10-25T06:53:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_05.json",
+          "sha256": "24e100bb107f42ddd0f7fd2fa21c70b26b983499397ea25503eafcb1491c6a26",
+          "reported_timestamp": "2026-10-25T06:54:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_02_06.json",
+          "sha256": "ee026748ab344b587dae04235e9b618ffea7255b9a396ce7e91f75a9b0d72dad",
+          "reported_timestamp": "2026-10-25T06:54:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_00.json",
+          "sha256": "6b4b0d1c026124d17abcc9fae93452c187fabd540bfd47b007494d49319af298",
+          "reported_timestamp": "2026-10-25T06:55:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_01.json",
+          "sha256": "bc00e2d0c47262cb413c19cef05dc96ff47cf8837c686d0292c241d03b5f18ad",
+          "reported_timestamp": "2026-10-25T06:55:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_02.json",
+          "sha256": "f0e558abcc9e2aaeeaff8d98e8041187548ac730d8a403074ae6847a045c74a7",
+          "reported_timestamp": "2026-10-25T06:55:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_03.json",
+          "sha256": "bd5d980bf382d86913e5f6d3bcfc28416c70f7f55e5d7f9fc7ed82a58e7a06bd",
+          "reported_timestamp": "2026-10-25T06:56:21Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_04.json",
+          "sha256": "f1e2cf4acc2b51aa8cf66e85879b37d13e3bb6a703287af04d6e17f0ba788595",
+          "reported_timestamp": "2026-10-25T06:14:14Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_05.json",
+          "sha256": "f1e2cf4acc2b51aa8cf66e85879b37d13e3bb6a703287af04d6e17f0ba788595",
+          "reported_timestamp": "2026-10-25T06:14:14Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_03_06.json",
+          "sha256": "f1e2cf4acc2b51aa8cf66e85879b37d13e3bb6a703287af04d6e17f0ba788595",
+          "reported_timestamp": "2026-10-25T06:14:14Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_00.json",
+          "sha256": "f1e2cf4acc2b51aa8cf66e85879b37d13e3bb6a703287af04d6e17f0ba788595",
+          "reported_timestamp": "2026-10-25T06:14:14Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_01.json",
+          "sha256": "c136ba2121aed1388492d1c5195ecd6caccbda95f700581072fa97fbdedf65ae",
+          "reported_timestamp": "2026-10-25T06:57:26Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_02.json",
+          "sha256": "f975dd674ebb5c5d3bd367bb4f3ace2e3d95add6dd12cb41467cbbef06783173",
+          "reported_timestamp": "2026-10-25T06:57:26Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_03.json",
+          "sha256": "32961877520406af8b0efd2502975ea236ed20a115fa4b53b1adfbf6406ba0a2",
+          "reported_timestamp": "2026-10-25T06:57:26Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_04.json",
+          "sha256": "34d37a1c5615f1579da18772fbde030bb4cde20cb6b3dce85961a7cc28854562",
+          "reported_timestamp": "2026-10-25T06:58:28Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_05.json",
+          "sha256": "f1e2cf4acc2b51aa8cf66e85879b37d13e3bb6a703287af04d6e17f0ba788595",
+          "reported_timestamp": "2026-10-25T06:14:14Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_04_06.json",
+          "sha256": "f1e2cf4acc2b51aa8cf66e85879b37d13e3bb6a703287af04d6e17f0ba788595",
+          "reported_timestamp": "2026-10-25T06:14:14Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_00.json",
+          "sha256": "f1e2cf4acc2b51aa8cf66e85879b37d13e3bb6a703287af04d6e17f0ba788595",
+          "reported_timestamp": "2026-10-25T06:14:14Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_01.json",
+          "sha256": "3fbf3adb9d5c21d756d400c46294e9be5d9a0110242afae524140ad979b117b8",
+          "reported_timestamp": "2026-10-25T06:58:28Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_02.json",
+          "sha256": "e6fabe954408da0dc535392a1405cdc1bc854aa9d2f95ab43ad8311014571b89",
+          "reported_timestamp": "2026-10-25T06:59:31Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_03.json",
+          "sha256": "99586b46d33c4d4825d7f40f6ba2cdbc1c70e43f26ea3a6288d15d2acaa107cb",
+          "reported_timestamp": "2026-10-25T06:59:31Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_04.json",
+          "sha256": "150287c00cd693e306c567ab77b4f037c749847865a8be2d841cee3bfaf1c25b",
+          "reported_timestamp": "2026-10-25T07:04:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_05.json",
+          "sha256": "f1e2cf4acc2b51aa8cf66e85879b37d13e3bb6a703287af04d6e17f0ba788595",
+          "reported_timestamp": "2026-10-25T06:14:14Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_05_06.json",
+          "sha256": "f1e2cf4acc2b51aa8cf66e85879b37d13e3bb6a703287af04d6e17f0ba788595",
+          "reported_timestamp": "2026-10-25T06:14:14Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "jakarta",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 6362934,
+      "boundary_name": "Jakarta Special Capital Region, Indonesia",
+      "archived_boundary_geometry_sha256": "56f9dfaaeafa01db34a24f421101d0a8f9dd7d59e93c5c5675b14d04060e44fd",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-04-25T05:29:26Z",
+        "2022-04-25T05:30:27Z"
+      ],
+      "source_hash": "5368274079bda0589db3403311fcdb404feaf3ec126ae95cd046b919261f01f7",
+      "boundary_file_hash": "614ee39bd5e08493e02d66fb47f458ab14647ca73f530ccb57e74c15519d0003",
+      "raw_tiles": [
+        {
+          "filename": "23b5b999b3dd8212d7919c4db267204bf1af5304.json",
+          "sha256": "38f6651a5863492e5f43ea52b25b914949a3c6a759c9f95b5e6319b32c5e2c17",
+          "reported_timestamp": "2022-04-25T05:29:26Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "b40709384ba2867f7962f48e82b833edfa187bba.json",
+          "sha256": "f07abe28af306c6f536b936479a6c8b90c55b6fcf02fb93818b569b1b4f76402",
+          "reported_timestamp": "2022-04-25T05:30:27Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "c80524afe85fe01a748f18d94d697ee796d1332a.json",
+          "sha256": "f0c3769bafdbc8aa3b02e3fade0c3a4c1c1662ba68de014e8f529eb3b9eba201",
+          "reported_timestamp": "2022-04-25T05:30:27Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "d9fa5cae2f7b1714c9cddac13d4125e7cbc45b6e.json",
+          "sha256": "af3bb0a57b66b7741233dc116814ee378ca0981e484039433051a47bbfdf727a",
+          "reported_timestamp": "2022-04-25T05:30:27Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "dc684ff3cb0ae4d68300317b55d4248a64d6e4d4.json",
+          "sha256": "e5cb08bf95c0c154fbd289f556087132614d78cca9826df8f1ea1c91acaa70a1",
+          "reported_timestamp": "2022-04-25T05:30:27Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "juhansburg",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 594508,
+      "boundary_name": "City of Johannesburg Metropolitan Municipality, Gauteng, South Africa",
+      "archived_boundary_geometry_sha256": "e48f31eabef9c95a5178d4187490487e53993d5f159cb193222894943c0725a2",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-04-30T16:36:10Z"
+      ],
+      "source_hash": "7fdcf667830fc4a31817447a2465f91d2ea36f65cc117c967bb32dab90c44e76",
+      "boundary_file_hash": "332b96a52113a2fb81fce01bb2a939a82b0a05ce65100fae1b7f9f3ff50dda76",
+      "raw_tiles": [
+        {
+          "filename": "44bdb8c6b08ca216c225737ba5d072f01c662192.json",
+          "sha256": "ed5970fcb56e9953f2b7cc734e054f657527bbe2a5aab09fd19f99985beef4df",
+          "reported_timestamp": "2022-04-30T16:36:10Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "kuala_lumpur",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 2939672,
+      "boundary_name": "Kuala Lumpur, Malaysia",
+      "archived_boundary_geometry_sha256": "aed655120252ad1bdcab4255e1493277883a025b354bfb5c471c408e3dce1471",
+      "requested_snapshot": "2026-10-25T05:50:46Z",
+      "reported_source_dates": [
+        "2026-10-25T06:11:33Z"
+      ],
+      "source_hash": "bb0633b36c471f4e982065f8b3b2630d84e4dcdcc23f7eb0fa8543ebfb6e8909",
+      "boundary_file_hash": "17e115b7dd45cdcc3018a4b47b82151da671cfcfc9d535d41119075bcd83a871",
+      "raw_tiles": [
+        {
+          "filename": "roads_00_00.json",
+          "sha256": "2a5f5f2bf71564977bf344fe8f1b5d18ade34ca46a163308be0acca0cb78aa97",
+          "reported_timestamp": "2026-10-25T06:11:33Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "lasvegas",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 170117,
+      "boundary_name": "Las Vegas, Clark County, Nevada, United States",
+      "archived_boundary_geometry_sha256": "d31301b5e5ac562076d0b8e7ac142ab9603862755289f620c7544acbea21df8e",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2021-12-22T21:07:57Z",
+        "2021-12-27T06:38:54Z",
+        "2021-12-27T06:56:02Z",
+        "2021-12-27T07:03:16Z",
+        "2021-12-27T07:04:13Z"
+      ],
+      "source_hash": "baa0aa801a83b8811f741f99422357fdf1f023379681e4b0d2521799d0b660cb",
+      "boundary_file_hash": "9af7953125ba2fc198be49f56d3d1b1a3380d9a888b2c0657a290305eba79a61",
+      "raw_tiles": [
+        {
+          "filename": "10ad8249daf006ac101da9e670523c726b949b8a.json",
+          "sha256": "2a65620551f1e3ae24f7e4bb8d168d9aed8586921b3830b664e68f2fdf2a91d7",
+          "reported_timestamp": "2021-12-27T07:03:16Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "110401fef1703421a6500c98b1365a18f5495839.json",
+          "sha256": "590fd3395be1dc19ca55177efc233a3d4ec4dc5199994306f6d1a7c3e055d516",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "2401d17d7248d33509be9171515254f66f44e82d.json",
+          "sha256": "3162ea7c4652f174e6e0d6a0caa141a7cf26b4361ea0c4dcf39c36db6e2ff6d7",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "2f8256b3acba0222095319db2724fa9744b0905b.json",
+          "sha256": "8c9775360a17baa5d8885e664921e7d0b4ac7241a0e181ab72baac86b1f5f101",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "3255ecaa313c28c722436c8f42c8f0d82807d7da.json",
+          "sha256": "de56ffa2fe7db141cf990272b37151f26439e148d6531cd61959629156fd7a04",
+          "reported_timestamp": "2021-12-27T07:03:16Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "41fc5bf3770549d20e78fa5cad6381b94057a1d6.json",
+          "sha256": "3b67530c2aa79f433648df46c359c727b2e08621ea44f79ecb32786fe2ac75d8",
+          "reported_timestamp": "2021-12-27T06:56:02Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "4cfebf0bca6167809bc4c3ac9208d879b9ef45be.json",
+          "sha256": "aafacedd58a7fe6fd64cf4b9a28afa38c38196e1b04e7049f91dbf84f177da22",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "59952ca0efbc60bcbabec0bbf0e8d5226a3405c9.json",
+          "sha256": "23f959b0b34e8a3fd5a9a8e2e62b32df56b1f320bf62da042ab375a5f75ca04c",
+          "reported_timestamp": "2021-12-27T07:03:16Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "65b3d92b5de9c0adf7581923d75aace2cafc5480.json",
+          "sha256": "703bd835e6d40520f26ebd45cb23b6a8b1d660e435f7152d35c693fdffc41a74",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "688109377abe305d2c148cd45f205481d4781f23.json",
+          "sha256": "cdd62b005355d257b0f051f946cd2cb438b03cc898601d1925bbb0fc881d8e87",
+          "reported_timestamp": "2021-12-22T21:07:57Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "6e739f6e43024534831c9ca727461c5c8965afc3.json",
+          "sha256": "a437e48ca71a5c3a744a561692a21b56a7492ef5fda397df787d5bb6c6a37f10",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "72c2e51617bfbd2f6ad1597f83ba4fcf94b5ffab.json",
+          "sha256": "637a372fb0b1d5946163ca92ba4d46c5528554f1b269766a755f101c9aa25674",
+          "reported_timestamp": "2021-12-27T07:03:16Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "838fefa802578a5601686bc34345d090da1bc9e6.json",
+          "sha256": "4f61bdde5343bf9aa5217cf8475d120b146dd192ab99c61110f02800ff63c415",
+          "reported_timestamp": "2021-12-27T07:03:16Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "88149db66d9dc821ad6dc0b5bb2b9ab73d4d6109.json",
+          "sha256": "96e8e247633d62ac8309f200d47c3c79f70910883ac65cbc549d01fe3563d33c",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "8b541ca9f08252f9b7e2e291c0332841e2bc9219.json",
+          "sha256": "1843819be71d0fff9c99d4d47bf16738ba2a67ef527a8e05e37f68b430e6e241",
+          "reported_timestamp": "2021-12-27T06:38:54Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "9ba734293dc92ba646e95302adc11bc1b54b1cce.json",
+          "sha256": "2c7561ee5661641455fe45f126027204924f7489efe08481d3947e996047409d",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "a3f595f761edeecc928f2fef3ffef7fac52a6a8d.json",
+          "sha256": "86038fc8dfc56a011a47bfb142ba26f05ae27956e576982e2d9b5939b1b0c2d6",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "cc4b91ee88c7c39e3abd1e9f3f4eb77235544240.json",
+          "sha256": "9fa3673cfb86687e585c0d05e39ded5bacb2423c27914d68fe6d32f8c0dc4d2a",
+          "reported_timestamp": "2021-12-27T07:03:16Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "db0a07be449460f25636a657904428d49b8aab15.json",
+          "sha256": "002d2d563f1e49955242d2687af70eda1343a29dae663d035217c33811f7ebbe",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "f519d176de35bf2c11b9e86b325ae858a703b420.json",
+          "sha256": "b24224822e564dff0c523ca07b8bd5f68c11de67481815bcf05715d5cdcfd50e",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "fc782607730e62a825add9699dda836c774486a7.json",
+          "sha256": "a9dde00c83dc04a894a03f59ba59769eb034868cf1b6db0fcfc5fae5a5c9bd48",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "fcfec321638c06fca2c71859bbca3a4407e95bc1.json",
+          "sha256": "45031fde018913db45d83037e4cdba0dd903f161058ddd0a009a20077fadff3c",
+          "reported_timestamp": "2021-12-27T07:03:16Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "london",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 65606,
+      "boundary_name": "London, Greater London, England, United Kingdom",
+      "archived_boundary_geometry_sha256": "f2ebe3e124e6fc33c543c932e50bca53115157bb7483e3656c2fbd3567e42ef1",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2021-12-22T21:07:57Z"
+      ],
+      "source_hash": "fcb64422e927c65af5b77645f4f01aa1c1391015161d8192669b9ef8dbb539a3",
+      "boundary_file_hash": "52c0d05b68a8aada6876999cad5ed54c2c0d2dad623d95e72d0d4ccaac788dae",
+      "raw_tiles": [
+        {
+          "filename": "688109377abe305d2c148cd45f205481d4781f23.json",
+          "sha256": "cdd62b005355d257b0f051f946cd2cb438b03cc898601d1925bbb0fc881d8e87",
+          "reported_timestamp": "2021-12-22T21:07:57Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "los_angeles",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 207359,
+      "boundary_name": "Los Angeles, Los Angeles County, California, United States",
+      "archived_boundary_geometry_sha256": "475056b04065dc48a8c117502ec5fd791b2f460282331e0c6aae558f3f870ffa",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-05-10T12:38:02Z",
+        "2022-05-10T12:39:07Z",
+        "2022-05-10T12:40:07Z",
+        "2022-05-10T12:41:18Z",
+        "2022-05-10T12:42:09Z",
+        "2022-05-10T12:43:09Z",
+        "2022-05-10T12:44:09Z",
+        "2022-05-10T12:45:09Z",
+        "2022-05-11T03:30:41Z"
+      ],
+      "source_hash": "c38ca3e2d6bd775d434b8e6846a517952edb68040ec661697e11db37cc733288",
+      "boundary_file_hash": "f02b383daa1c2fc3cba609dc38399ed175738d6d9a5e815372e3b6cb8e73c0de",
+      "raw_tiles": [
+        {
+          "filename": "04d6fead63bac62120c4e50dea18a0d36f30132e.json",
+          "sha256": "8480b588fbc7fa1dd5367ee3ce94d60d66e064549abe18c2eece9fba470ba39f",
+          "reported_timestamp": "2022-05-10T12:44:09Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "0711fbf1d4cf2cac4ff5746d66026ea6f11a58b1.json",
+          "sha256": "d42a131ca74c5a18247448a599065f4940de58f00a6f134d186044c179219011",
+          "reported_timestamp": "2022-05-10T12:41:18Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "10a6374aa3a1692444441030d0afe3ea318f73fe.json",
+          "sha256": "2bbd84d3f5f6937fe667c69406e438c153967352493cc5528cfc661c90ab6a09",
+          "reported_timestamp": "2022-05-10T12:43:09Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "2ee1c99d87ef01fb44d60716025670acdd98db9a.json",
+          "sha256": "26e3e95bc2b5d389b029c59fe30611c066bfadbce836d2ca1499e37e98acb15f",
+          "reported_timestamp": "2022-05-11T03:30:41Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "3cc370d462fa1d59aacf41cb94d8c8fc0f01264b.json",
+          "sha256": "b43d17de1f54f393f7f46d60502f171246603f983f66264d2a21edae598c945f",
+          "reported_timestamp": "2022-05-10T12:38:02Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "49ae814c3b9a7bdf31ab0f55a1bfb320a8bb186b.json",
+          "sha256": "d25ada777a700fa41bdaaf094c717adff06f387b3c44d7c613b2183078ff4854",
+          "reported_timestamp": "2022-05-10T12:42:09Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "6000365338bf6c84dafe21fd596f70352f1c10be.json",
+          "sha256": "15a2e3551aef0a8c9a98678aa78a3bcd6caa54868b40b89054df1599761c4579",
+          "reported_timestamp": "2022-05-10T12:38:02Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "6371e3ceee450234380f3b4316840071072278d4.json",
+          "sha256": "c9d32b5174dad059a8443269cd7efbc6e2a7bb2e09d12b1542e75dea47ceb00d",
+          "reported_timestamp": "2022-05-10T12:45:09Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "70e697388b9b5c44d98e1fc07e42fd6116802039.json",
+          "sha256": "68c0388b4c96ed692108ca31656c8a595fe0d3ff6b4d237ac1b26d3f7c2eff2a",
+          "reported_timestamp": "2022-05-10T12:43:09Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "7779548ed6204069a71c8613607dc2e7e3ea9d31.json",
+          "sha256": "d14158273886df74023ec3d0222c39e4a8948b20dc4b24697186d17778895651",
+          "reported_timestamp": "2022-05-10T12:40:07Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "7f42fc4b4b8fdc0df98077ad0050d61d443b89c4.json",
+          "sha256": "5b7ad30e9bac111f6596493cf7a7058a87daafa7b20da783e0f5734a16b178b7",
+          "reported_timestamp": "2022-05-10T12:39:07Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "a0274480d46e68ec063980a84f80d55b3575a7b8.json",
+          "sha256": "73aa4ef036e9de8d7c8a5177030ecfcd51d75e4e75a0444ab53b7b57e91acb55",
+          "reported_timestamp": "2022-05-10T12:38:02Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "b8955bc48f6d784101de2b4cb77d1cc73ae938a8.json",
+          "sha256": "2272f81e38125dde16614fb5049d4f4c0f0160ee0627eb3a4068962f24058ff4",
+          "reported_timestamp": "2022-05-10T12:41:18Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "b9f005371a02a6657f9ff2c349ec490892172083.json",
+          "sha256": "c9d73a44b0583fdb56536bd90e7477eada9b118e1e16c3d259bcf57c18e7dd9e",
+          "reported_timestamp": "2022-05-10T12:38:02Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "madrid",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 5326784,
+      "boundary_name": "Madrid, Área metropolitana de Madrid y Corredor del Henares, Community of Madrid, 28001, Spain",
+      "archived_boundary_geometry_sha256": "071794969b1749198112597928be653176b95352e795b82f417e66d689c3cff3",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-01-31T14:22:07Z"
+      ],
+      "source_hash": "853ece86e32d2f4df162ba2dc16017d1e80c9882f268dd040497f6e8a4553ad6",
+      "boundary_file_hash": "969dd0b53684fd5e2a425a27a2ecdb03e4705d9c887cb9131aaa63b8908fb0b4",
+      "raw_tiles": [
+        {
+          "filename": "0c9151285f9f3375ecbead94a5a7380ef4af27a3.json",
+          "sha256": "6f37d7b6ebf3d9d27e2b25b6079f39237c20f574debed337370b1a781fd98be4",
+          "reported_timestamp": "2022-01-31T14:22:07Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "melbourne",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 4246124,
+      "boundary_name": "Melbourne, City of Melbourne, Victoria, Australia",
+      "archived_boundary_geometry_sha256": "a1d6f30c476c9fac8aa742108e1f5d33400611435c4ee14e9bc12c83e6d54cf2",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-01T16:45:55Z",
+        "2022-02-01T16:46:58Z",
+        "2022-02-01T16:47:58Z",
+        "2022-02-01T16:49:00Z",
+        "2022-02-01T16:50:04Z",
+        "2022-02-01T16:51:06Z"
+      ],
+      "source_hash": "264a269577cfedce72864476c478dcc3cdc2d179fae6d0fda770e50ea4493eff",
+      "boundary_file_hash": "3eb108e245c17971cc3ce06242b6160d84c62377ff042f084a38cd1ce93b4331",
+      "raw_tiles": [
+        {
+          "filename": "1ad38c75ce3fbb7585b60f528df3fa58aa7dd878.json",
+          "sha256": "4de85fff9f2fde85979411d50613b2b73ea32399c10825cc618a52d38e7d610c",
+          "reported_timestamp": "2022-02-01T16:45:55Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "3ae9062334080256cbf4076cda57046c50c5aced.json",
+          "sha256": "970be7b8d494c13916a0f39618654257f3757ed6b26b23a3dc2452e3afb1b00a",
+          "reported_timestamp": "2022-02-01T16:49:00Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "42a34b43b73cee33795086b83f8cc59330df0e24.json",
+          "sha256": "89894742dbcf60fd4f6190baba230e373ea026d973252afa197791499daf3543",
+          "reported_timestamp": "2022-02-01T16:50:04Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "4683dcda2e6f4323e04a2f30a21854d609af3a86.json",
+          "sha256": "6f084694e76b33f702e6f13ca503898ab64e6af499f95ff1ea01afc956b5ff84",
+          "reported_timestamp": "2022-02-01T16:49:00Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "786974a8d47edb60c30970f31003a15db97cc674.json",
+          "sha256": "8b092cb33359e9b36e776a9ef4491c7f83b0209ad9f1b9f1a95a0ba0d07d7ba4",
+          "reported_timestamp": "2022-02-01T16:47:58Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "87b68760a05d446dda63497aa4ce4a92e0645aee.json",
+          "sha256": "45cd75fa6fc9eb8e0af5ade807c817dea3a6c979663a9d3d2d9ac07659992384",
+          "reported_timestamp": "2022-02-01T16:50:04Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "995f41b393792d89d315deac2476c4ea882b14d6.json",
+          "sha256": "4b054286accddb6266844eb5dc317e1802474c9290f7a6d831e1940acb5c8e42",
+          "reported_timestamp": "2022-02-01T16:46:58Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "c9ddf681ee506f1857e241030287e7275243f069.json",
+          "sha256": "5bf271327d06c9ba8cb73ecd967184d05124458d377bf1fae85763f2818f12c4",
+          "reported_timestamp": "2022-02-01T16:51:06Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "d8f0b6530be82dc174f77f252e3d263a44ce6771.json",
+          "sha256": "a3f18b620cdcefe971c7d3e95ee5f76960639d83a687e715e32ee3b341c995d0",
+          "reported_timestamp": "2022-02-01T16:47:58Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "da108aaefee60b652d597edb87f231fccd912f75.json",
+          "sha256": "650feee1b724a67a31763ca1a8860e6a50062798db123d184ec7ea496522a6ee",
+          "reported_timestamp": "2022-02-01T16:50:04Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "e61b4fff027695b801beb689b104815135442588.json",
+          "sha256": "89c04ed1da8715d5ea3a6c4e02df77ab8b9d324b6c784bcdd2cc1e0380ff93c7",
+          "reported_timestamp": "2022-02-01T16:50:04Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "fae59b438ab1a4803db9b39cc99a35239873e4f9.json",
+          "sha256": "675942eb21d779cedd91923c6d8ee651753bdb11e59622fe8a3a543f5f0808fb",
+          "reported_timestamp": "2022-02-01T16:45:55Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "mexico_city",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 1376330,
+      "boundary_name": "Mexico City, Mexico",
+      "archived_boundary_geometry_sha256": "28cf87fcaa90119c6061cb9f0c1c275c9e4e8cb50388e9bf800ba70ea88616a2",
+      "requested_snapshot": "2026-10-25T05:59:48Z",
+      "reported_source_dates": [
+        "2026-10-25T06:18:30Z",
+        "2026-10-25T06:19:35Z",
+        "2026-10-25T06:21:41Z",
+        "2026-10-25T06:22:39Z"
+      ],
+      "source_hash": "55f8b4e7aac0f281b966976d14be0a8df23c3bf7842647ac808aca28d96fa2e5",
+      "boundary_file_hash": "38754707cf7dcdffa876a1df3d8b39a0e8e7bf3900fd37688ffb823d0d031656",
+      "raw_tiles": [
+        {
+          "filename": "roads_00_00.json",
+          "sha256": "a9ad912f5ad9e4337dc96e24486a76b2408a8032554df4b1bc7e1fc88ff7bf79",
+          "reported_timestamp": "2026-10-25T06:18:30Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_01.json",
+          "sha256": "8e174ddb6f5f5a768c8ef9f664ee5396ef61e689ca121ce1f7589fecdd5f0765",
+          "reported_timestamp": "2026-10-25T06:19:35Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_00.json",
+          "sha256": "1f8b769763f05a53159a35069cd845563bf9e85d710ee5ffd03e549b0f463f3f",
+          "reported_timestamp": "2026-10-25T06:21:41Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_01.json",
+          "sha256": "0b4c9b071a4e50a49768b8596e79b20170f4f7c231d9dfd23c94d32f25b67a4d",
+          "reported_timestamp": "2026-10-25T06:22:39Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "milan",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 44915,
+      "boundary_name": "Milan, Lombardy, Italy",
+      "archived_boundary_geometry_sha256": "fb3585a7aeb89d9f19918ce54049ecf5947699c22bd917f44b791928bb5d0ac3",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-23T08:27:24Z"
+      ],
+      "source_hash": "1786736919d7e73441c353c1adfb9f0479df6d344fef58a72db4a5acc610d0e8",
+      "boundary_file_hash": "7371201253b4004f4d60b4dd085e710ac7dfde9055a9ca2321ba1c33b4cd55bd",
+      "raw_tiles": [
+        {
+          "filename": "553a12a12ef1c707c34f342aa2e6de2ee736f468.json",
+          "sha256": "3845eb2735950e87b02c02d42cadf9403c823d0c8d31a932de547d5b3145b5b2",
+          "reported_timestamp": "2022-02-23T08:27:24Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "moscow",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 2555133,
+      "boundary_name": "Moscow, Central Federal District, Russia",
+      "archived_boundary_geometry_sha256": "1e546d09fee43e97cf878df90d8a11928f17392600f24e9a86237395e140b1ed",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-19T15:07:11Z",
+        "2022-02-19T17:31:09Z"
+      ],
+      "source_hash": "adcc1594d8cbf2134de99e6bc6ab71b9c5f755e49d8f417c126fc4bdec7993e7",
+      "boundary_file_hash": "1e219cba9215c0bcb063e06a325d0829d2bfeb687798aab1652361562552191d",
+      "raw_tiles": [
+        {
+          "filename": "09908360bb9cdf0ee7a158c1d18b5e852af1e729.json",
+          "sha256": "5ffc371ebe6101f3593bd3c632a49a67bffe4287ea29bff385a21e2852b27d98",
+          "reported_timestamp": "2022-02-19T17:31:09Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "603069e735e4461ddd79794bac2456830a83c497.json",
+          "sha256": "d3b64cca0f097d0e4c6e42d57fbceb9125af5b50c13cded8c7473ce96a8bc09f",
+          "reported_timestamp": "2022-02-19T15:07:11Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "7c3262fabb931f6ce3348a52b1393073c11e204d.json",
+          "sha256": "6713eace00fb5c3dcf349be21d536d02a7e890c4a8ad21d083f25df53ef5fff5",
+          "reported_timestamp": "2022-02-19T15:07:11Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "82c3605f2b3a2390684818d3ed485ba6a77ddd80.json",
+          "sha256": "abc839f4a15d8e3ea2e0c9f0c2aea7a81d00acc234a3954a190963c71fc8d23b",
+          "reported_timestamp": "2022-02-19T15:07:11Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "bcffb2be78fb7de459cfa416804349e12823092a.json",
+          "sha256": "d70b9549b18e924bfd80b02162d5bcc4c84fdfe624e28b8b42a73ef7d6ec6a32",
+          "reported_timestamp": "2022-02-19T15:07:11Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "mumbai",
+      "boundary_osm_type": "derived_union",
+      "boundary_osm_id": "R7964376+R7964375",
+      "boundary_name": "Mumbai: union of Mumbai City District and Mumbai Suburban District, Maharashtra, India",
+      "archived_boundary_geometry_sha256": "484d7fa905da827163b18e1104cba9f27b06dc272ceb0a8349dcda8dc41db157",
+      "requested_snapshot": "2026-10-25T17:14:55Z",
+      "reported_source_dates": [
+        "2026-10-25T17:34:36Z",
+        "2026-10-25T17:36:36Z"
+      ],
+      "source_hash": "04913c3076cbc3a397ed5c737442bcdea7572fde2381049774cdae8985505ff9",
+      "boundary_file_hash": "750de1cd5fb6b8df950b80c0dbae411c13189a98779ec94f97dd102b08e369a1",
+      "raw_tiles": [
+        {
+          "filename": "roads_00_00.json",
+          "sha256": "f2d5adb13c943621a4d4b0d9cf9456213a1ba61bd49afd0b5cd7527d55b69fd0",
+          "reported_timestamp": "2026-10-25T17:34:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_00.json",
+          "sha256": "03d8ec88405deb3cadc766018678d489c06546b79b5fbccfd0d43b8a4534d7dc",
+          "reported_timestamp": "2026-10-25T17:36:36Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "newyork",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 175905,
+      "boundary_name": "New York, United States",
+      "archived_boundary_geometry_sha256": "7a2f3a9e811a5fd430bba866c863094e3509bd688ad6bff306cec37fa76c0b06",
+      "requested_snapshot": "2026-10-25T05:53:31Z",
+      "reported_source_dates": [
+        "2026-10-25T06:12:36Z",
+        "2026-10-25T06:13:30Z",
+        "2026-10-25T06:14:30Z"
+      ],
+      "source_hash": "c40b7a60f71f56bd0e33c1347a1b1fb0fc704b6df7a235671ebcee68c1f2f0d5",
+      "boundary_file_hash": "dc7167eb86a1b13e44bb2d750124dac7a4d00b865ead0e4e1906659d634ed141",
+      "raw_tiles": [
+        {
+          "filename": "roads_00_00.json",
+          "sha256": "1b7fb61820920e61c949bd4986efafd05748dbbae82708cd67536cc93ddd8ac1",
+          "reported_timestamp": "2026-10-25T06:12:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_01.json",
+          "sha256": "8d24dce55bd59e830f24f696d9de1f34b70f2ee94cf325e78fd1c7ded24ea15a",
+          "reported_timestamp": "2026-10-25T06:13:30Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_00.json",
+          "sha256": "8253afa52a47860f594da6f28692ed1070870530c17c9144c1f92a22c02f2c67",
+          "reported_timestamp": "2026-10-25T06:14:30Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_01.json",
+          "sha256": "b51fb22deafb2f827822bb430dd09a33a5bd7901f648912f40ddc98f252b746a",
+          "reported_timestamp": "2026-10-25T06:14:30Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "osaka",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 341906,
+      "boundary_name": "Osaka Prefecture, Japan",
+      "archived_boundary_geometry_sha256": "8050a9718e7150b9f316d8f70a1b154996e66698fb6fc813b8d0ce71291067ba",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-25T16:35:09Z",
+        "2022-02-25T16:37:13Z"
+      ],
+      "source_hash": "3bf426e69aa561d401cf184131738913eaa35d06659060cc13f908a563efa86a",
+      "boundary_file_hash": "09674daa6c303d7a3a55c5cc76dd3da5ce8336fff5156515c4bdb6d8a1522be8",
+      "raw_tiles": [
+        {
+          "filename": "40d8fae0e71c70dc67b37769387b3f18fe6f5376.json",
+          "sha256": "ae6a6abc1fe1bd6f3505a4c2a4fbe74f7285dbcf34f13668ffeff4213bcc220f",
+          "reported_timestamp": "2022-02-25T16:37:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "4cd77e91494ab00171c012f8a0dbca5cd0fff83f.json",
+          "sha256": "70500f7e0a142fdc4e4e3c747d8d34c5a22ad90c4d09141bbffa9075432b4500",
+          "reported_timestamp": "2022-02-25T16:37:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "ae901671cd67de7d1604f33a97fc7fbdf12e15f6.json",
+          "sha256": "1f523a28201afe220fa1dc90d2b73d499437e94ffd2a7180b07030769ac11263",
+          "reported_timestamp": "2022-02-25T16:37:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "e3730455755de62e49328e6bfe591cb19c9f05c5.json",
+          "sha256": "eaf190e8d5531115e0832452282e45cb57be4e705d5be5926272e53efbb91fb8",
+          "reported_timestamp": "2022-02-25T16:35:09Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "ottawa",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 4136816,
+      "boundary_name": "Ottawa, Eastern Ontario, Ontario, Canada",
+      "archived_boundary_geometry_sha256": "0900c12d3c061fc44b7b1437993e95a71d20282da44ff71fdf021bbeba206b67",
+      "requested_snapshot": "2026-10-25T06:04:40Z",
+      "reported_source_dates": [
+        "2026-10-25T06:23:49Z",
+        "2026-10-25T06:26:48Z",
+        "2026-10-25T06:27:49Z",
+        "2026-10-25T06:28:45Z",
+        "2026-10-25T06:31:51Z",
+        "2026-10-25T06:32:56Z"
+      ],
+      "source_hash": "59ddcabefd0bf914d56f759053e721e08409c36d4218048beefb121fbcd7c7f3",
+      "boundary_file_hash": "f9839f8519e7a6caad4cf8cc13d8af1a0f0f8176c27ff61e8975a2f50e005e10",
+      "raw_tiles": [
+        {
+          "filename": "roads_00_00.json",
+          "sha256": "2ef42cc8dac7b79cddd0eb4d442891885ba69c920b9b3042df63f5afbfe05ce4",
+          "reported_timestamp": "2026-10-25T06:23:49Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_01.json",
+          "sha256": "3adafe7576ebeef8b295ec29e4b9a260a58dcb6f348972b32935b6e0afa26bb2",
+          "reported_timestamp": "2026-10-25T06:26:48Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_02.json",
+          "sha256": "4a926e03878b1f2b25e86140f7a57eb598560fd9acf0068676f71b022a1bdb8d",
+          "reported_timestamp": "2026-10-25T06:27:49Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_03.json",
+          "sha256": "c44786a8457798163633527742a6a265be885e73ecbcddca64cee0575b87a943",
+          "reported_timestamp": "2026-10-25T06:27:49Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_00.json",
+          "sha256": "704ae272c9b858f14ed5b58a74ed6ad84cdebb8a4f8e07d0f8116957b6c849a2",
+          "reported_timestamp": "2026-10-25T06:28:45Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_01.json",
+          "sha256": "e599d720c008dd2a035163da5a134f46703d73229cb1a0dee287a2b1269cef28",
+          "reported_timestamp": "2026-10-25T06:28:45Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_02.json",
+          "sha256": "5dfbeaab61811d47ae3b29d7b3d0040b830e0e682025e60fa6c8f32cb2953d69",
+          "reported_timestamp": "2026-10-25T06:31:51Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_01_03.json",
+          "sha256": "96b2dcf0fa98741a54916ce9c7dd8f37ea5b958edb94ce340077bc9a8977ec0a",
+          "reported_timestamp": "2026-10-25T06:32:56Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "paris",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 7444,
+      "boundary_name": "Paris, Ile-de-France, Metropolitan France, France",
+      "archived_boundary_geometry_sha256": "d2845e90f8d6ec73bf17a44aeab3e211f9bda5d7d8a4833622fd1a7e159611e7",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2021-12-22T21:07:57Z",
+        "2021-12-27T06:38:54Z",
+        "2021-12-27T06:56:02Z",
+        "2021-12-27T07:03:16Z",
+        "2021-12-27T07:04:13Z",
+        "2021-12-29T19:00:59Z",
+        "2021-12-30T19:33:28Z"
+      ],
+      "source_hash": "22673cd188851ab211879d73b53bece8deb499ee996ae4cd33416d9b2f3f09bd",
+      "boundary_file_hash": "3820bf46d50b8849611a39ff99bde47b2c38196906080f6c3f12ddf77da31c10",
+      "raw_tiles": [
+        {
+          "filename": "10ad8249daf006ac101da9e670523c726b949b8a.json",
+          "sha256": "2a65620551f1e3ae24f7e4bb8d168d9aed8586921b3830b664e68f2fdf2a91d7",
+          "reported_timestamp": "2021-12-27T07:03:16Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "110401fef1703421a6500c98b1365a18f5495839.json",
+          "sha256": "590fd3395be1dc19ca55177efc233a3d4ec4dc5199994306f6d1a7c3e055d516",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "2401d17d7248d33509be9171515254f66f44e82d.json",
+          "sha256": "3162ea7c4652f174e6e0d6a0caa141a7cf26b4361ea0c4dcf39c36db6e2ff6d7",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "2f8256b3acba0222095319db2724fa9744b0905b.json",
+          "sha256": "8c9775360a17baa5d8885e664921e7d0b4ac7241a0e181ab72baac86b1f5f101",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "3255ecaa313c28c722436c8f42c8f0d82807d7da.json",
+          "sha256": "de56ffa2fe7db141cf990272b37151f26439e148d6531cd61959629156fd7a04",
+          "reported_timestamp": "2021-12-27T07:03:16Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "41fc5bf3770549d20e78fa5cad6381b94057a1d6.json",
+          "sha256": "3b67530c2aa79f433648df46c359c727b2e08621ea44f79ecb32786fe2ac75d8",
+          "reported_timestamp": "2021-12-27T06:56:02Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "4cfebf0bca6167809bc4c3ac9208d879b9ef45be.json",
+          "sha256": "aafacedd58a7fe6fd64cf4b9a28afa38c38196e1b04e7049f91dbf84f177da22",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "59952ca0efbc60bcbabec0bbf0e8d5226a3405c9.json",
+          "sha256": "23f959b0b34e8a3fd5a9a8e2e62b32df56b1f320bf62da042ab375a5f75ca04c",
+          "reported_timestamp": "2021-12-27T07:03:16Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "65b3d92b5de9c0adf7581923d75aace2cafc5480.json",
+          "sha256": "703bd835e6d40520f26ebd45cb23b6a8b1d660e435f7152d35c693fdffc41a74",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "688109377abe305d2c148cd45f205481d4781f23.json",
+          "sha256": "cdd62b005355d257b0f051f946cd2cb438b03cc898601d1925bbb0fc881d8e87",
+          "reported_timestamp": "2021-12-22T21:07:57Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "6e739f6e43024534831c9ca727461c5c8965afc3.json",
+          "sha256": "a437e48ca71a5c3a744a561692a21b56a7492ef5fda397df787d5bb6c6a37f10",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "72c0fa640c2f54ebf74cf8a0f63dbc4889a48ad9.json",
+          "sha256": "3c7af630fda41272ea770bfbc5b725bdbefffe5de969982d053f6235bdd51271",
+          "reported_timestamp": "2021-12-29T19:00:59Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "72c2e51617bfbd2f6ad1597f83ba4fcf94b5ffab.json",
+          "sha256": "637a372fb0b1d5946163ca92ba4d46c5528554f1b269766a755f101c9aa25674",
+          "reported_timestamp": "2021-12-27T07:03:16Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "838fefa802578a5601686bc34345d090da1bc9e6.json",
+          "sha256": "4f61bdde5343bf9aa5217cf8475d120b146dd192ab99c61110f02800ff63c415",
+          "reported_timestamp": "2021-12-27T07:03:16Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "88149db66d9dc821ad6dc0b5bb2b9ab73d4d6109.json",
+          "sha256": "96e8e247633d62ac8309f200d47c3c79f70910883ac65cbc549d01fe3563d33c",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "8b541ca9f08252f9b7e2e291c0332841e2bc9219.json",
+          "sha256": "1843819be71d0fff9c99d4d47bf16738ba2a67ef527a8e05e37f68b430e6e241",
+          "reported_timestamp": "2021-12-27T06:38:54Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "8e81d9cbdf3e0dae1c8eb4557a7e982f977035ac.json",
+          "sha256": "394ba1187b4390fb769ecb331ac2655c883ffcb87553d6e106dbaebd89d66d20",
+          "reported_timestamp": "2021-12-30T19:33:28Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "9ba734293dc92ba646e95302adc11bc1b54b1cce.json",
+          "sha256": "2c7561ee5661641455fe45f126027204924f7489efe08481d3947e996047409d",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "a3f595f761edeecc928f2fef3ffef7fac52a6a8d.json",
+          "sha256": "86038fc8dfc56a011a47bfb142ba26f05ae27956e576982e2d9b5939b1b0c2d6",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "cc4b91ee88c7c39e3abd1e9f3f4eb77235544240.json",
+          "sha256": "9fa3673cfb86687e585c0d05e39ded5bacb2423c27914d68fe6d32f8c0dc4d2a",
+          "reported_timestamp": "2021-12-27T07:03:16Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "db0a07be449460f25636a657904428d49b8aab15.json",
+          "sha256": "002d2d563f1e49955242d2687af70eda1343a29dae663d035217c33811f7ebbe",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "f519d176de35bf2c11b9e86b325ae858a703b420.json",
+          "sha256": "b24224822e564dff0c523ca07b8bd5f68c11de67481815bcf05715d5cdcfd50e",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "fc782607730e62a825add9699dda836c774486a7.json",
+          "sha256": "a9dde00c83dc04a894a03f59ba59769eb034868cf1b6db0fcfc5fae5a5c9bd48",
+          "reported_timestamp": "2021-12-27T07:04:13Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "fcfec321638c06fca2c71859bbca3a4407e95bc1.json",
+          "sha256": "45031fde018913db45d83037e4cdba0dd903f161058ddd0a009a20077fadff3c",
+          "reported_timestamp": "2021-12-27T07:03:16Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "rodos",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 452614,
+      "boundary_name": "Rhodes, Aegean, Greece",
+      "archived_boundary_geometry_sha256": "5df1c5d9a2ad0a1d1241fec438b399540ef7ebcc2542e2a5b836058e2183d221",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2021-12-16T18:58:44Z"
+      ],
+      "source_hash": "2a5bec6af7a4da44b2d9c7a9ed893469646a71dd20418f458ab4cdcb96dac421",
+      "boundary_file_hash": "42945ee41a43bc334d5ec430f33e38d34f797beb09a7375642330d5422cef4f5",
+      "raw_tiles": [
+        {
+          "filename": "a65f375e7d9da1ef7cad4cd8031a272fc2623576.json",
+          "sha256": "fe63492d95bdb7ad698380533478428be66ae1699b6f1282c443b5c9d782dc98",
+          "reported_timestamp": "2021-12-16T18:58:44Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "san_francisco",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 111968,
+      "boundary_name": "San Francisco, California, United States",
+      "archived_boundary_geometry_sha256": "0afd8db05d63316ab41632541dfe2cdb8f4bccb5f232e18f48780f5ecf80179c",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-18T09:06:21Z"
+      ],
+      "source_hash": "d502dd099023738a33453be85c57b5b91a47d30ea94c11b0ffa988405ec2b34a",
+      "boundary_file_hash": "08206935dcbd92e41f9fa03fd1d29aba75c72f30ad57cd5071eef3a0d73ce723",
+      "raw_tiles": [
+        {
+          "filename": "55b7f56e6b0ce4f5d0c809c78c7851dcb24c09d0.json",
+          "sha256": "db1dcb82f51dc9f26b69abc2d6713459ce6af0523d8590036b08dc987cfedf1d",
+          "reported_timestamp": "2022-02-18T09:06:21Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "sao_paulo",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 298285,
+      "boundary_name": "São Paulo, Região Imediata de São Paulo, Região Metropolitana de São Paulo, Região Geográfica Intermediária de São Paulo, São Paulo, Southeast Region, Brazil",
+      "archived_boundary_geometry_sha256": "eec2d4a414b282cdfcac539d0be1a8e6fdc8640bd178ee52348803cc01d83ffc",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-04-21T05:43:07Z"
+      ],
+      "source_hash": "3230d6daaa1a4119346b97b3dda5e740ac344aabb90febe19d8dd5fdc3598eea",
+      "boundary_file_hash": "2b81cf3fa552228b4e656c4ac48a0b5bc8693013e2f0f55cbd66812dac406e69",
+      "raw_tiles": [
+        {
+          "filename": "6e016ab875629dae9bc482064dc68582145a3411.json",
+          "sha256": "301960d2cb9cc75ee76e2361a502dc5ce86d43cecc64d18d4f72e6a8a7ca56d6",
+          "reported_timestamp": "2022-04-21T05:43:07Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "seoul",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 2297418,
+      "boundary_name": "Seoul, South Korea",
+      "archived_boundary_geometry_sha256": "41abc201d08303136d56ce4d45a7b705a9eae31caf72d88a274fb40792495364",
+      "requested_snapshot": "2026-10-25T05:56:50Z",
+      "reported_source_dates": [
+        "2026-10-25T06:16:34Z"
+      ],
+      "source_hash": "633a684f7264ee053a3052e77a5435bf171630f3a62b9408fa53e07daba1476b",
+      "boundary_file_hash": "cebf17009354daa4da538ba526a3c8ea7f8a75bac6ae1a3c13a9e570c2d3aaf0",
+      "raw_tiles": [
+        {
+          "filename": "roads_00_00.json",
+          "sha256": "d95ddeeeaeb60095816be3a8e354e3a0c96b82203dc75e0802464ac86f67b7c2",
+          "reported_timestamp": "2026-10-25T06:16:34Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "roads_00_01.json",
+          "sha256": "c979eb48ec66a05f36f65115fd51ef7db8c867e2410149b8d8d1e61d3b4e8e26",
+          "reported_timestamp": "2026-10-25T06:16:34Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "shanghai",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 913067,
+      "boundary_name": "Shanghai, China",
+      "archived_boundary_geometry_sha256": "535fb09b5619083fef96cd6a564679ecd1c0f9a92bcb6230e16f2f871d581283",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-01-31T18:11:54Z",
+        "2022-01-31T18:12:52Z",
+        "2022-01-31T18:13:54Z",
+        "2022-01-31T18:14:52Z",
+        "2022-01-31T18:16:54Z"
+      ],
+      "source_hash": "e457240feadf7f318adcb638138777d8c7261a066bc0e2536636b90b91c81444",
+      "boundary_file_hash": "c71af05e8422f38b792cedf398214c2fef7dd02576478a8913d6feb863d0e83b",
+      "raw_tiles": [
+        {
+          "filename": "33941de371d76f07128e00d2c6eb45d29a11560c.json",
+          "sha256": "0eacf660049ac5851c1e2a699379f209e575f0265a70b9686be7a77b7c56ef52",
+          "reported_timestamp": "2022-01-31T18:12:52Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "43abfa37b15e0462894a76100cab405e91d664b0.json",
+          "sha256": "93aa976d823b427b46fd6f474ebdf4af0c6155184dec3493b3ee2eeb7c1c3472",
+          "reported_timestamp": "2022-01-31T18:12:52Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "5725fb3a16ba3985a12dedb620747901fae85272.json",
+          "sha256": "c37fd83663263237d8ee507d843cbff01e63fcd6c3d487758fd8bf339352c28c",
+          "reported_timestamp": "2022-01-31T18:16:54Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "8028886839bf117ecf9e7ca1f01b388b116a9cde.json",
+          "sha256": "6e4af8ff77ef570a811fb717b7d4f5e0f21f8f743bf072905fabfde1b9851ae6",
+          "reported_timestamp": "2022-01-31T18:12:52Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "a54d620c5367506fbabe4ba0bec7fe4c59094bf6.json",
+          "sha256": "4a1f1d43995097bdee40c3f6f658366be7b4dfa4ba91907a2cc2945444121d90",
+          "reported_timestamp": "2022-01-31T18:13:54Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "a62c0bd38fa33a445c10672bcd201a25d8b583fc.json",
+          "sha256": "ae671c927bed5d91dbdc54ee90e7575d471869ffb798c97145b20c7561a7df8f",
+          "reported_timestamp": "2022-01-31T18:14:52Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "ae442df721d3888558c6d94a40768aeaaaf925e5.json",
+          "sha256": "f917175fc9303e83501eb5fac09764d742670a26e4eae88f458fc18851c9159e",
+          "reported_timestamp": "2022-01-31T18:11:54Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "ae8ef031f72eed0bc83b4f1c772b00504ea5b338.json",
+          "sha256": "c897cff055053b3ffd6e0c2d33470085cfeb2d04324b529975413925577b4180",
+          "reported_timestamp": "2022-01-31T18:12:52Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "c7b68c648208ca78919707ba39424e2d8ec01616.json",
+          "sha256": "6cf68385f88a7c0c08a7d912c5605e6f15e737ce46bb40aca6dd8c1a1dcf753d",
+          "reported_timestamp": "2022-01-31T18:11:54Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "f0eeb16092365139708ddfc0daee51df6f08c735.json",
+          "sha256": "c11f2b6e865aea8f018a2da38acf1501ae789cb019eab8d425ca2c8846e4efcd",
+          "reported_timestamp": "2022-01-31T18:14:52Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "singapur",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 536780,
+      "boundary_name": "Singapore",
+      "archived_boundary_geometry_sha256": "246ffdd0d94c4818cc5e15c21d52f989603807cc7dd2c4d686f0077266d2a31f",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-01-29T21:44:28Z",
+        "2022-01-29T21:45:27Z"
+      ],
+      "source_hash": "31ac461927ffdf45bec15884c24f74aecab24d030b43c9d2e41ace11074ed045",
+      "boundary_file_hash": "15dfaeb5c2780ccf4d3cd24d3a4d5e4ceaf8cda76eaf645ead0c960146bad7d6",
+      "raw_tiles": [
+        {
+          "filename": "1302d4810d36140a1dbf35b0f9b4c71653e09f55.json",
+          "sha256": "d82c5b07f10fc843e5093a60e76cfaaf36cf7267c6e983b2aa700518128c6437",
+          "reported_timestamp": "2022-01-29T21:44:28Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "41ebb07dbc289f094a555f2b89dc59260c5e9aa6.json",
+          "sha256": "2ee6c9a7e908e1dde42d2f99815b5e2cc0cc9b9af6cb33818a5b8ee3dca6ceac",
+          "reported_timestamp": "2022-01-29T21:45:27Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "b0002a8c716f9189564b397e31a3e4cd3637da51.json",
+          "sha256": "df0410117ad66dbf85d9dd7086249b2e55206a1efcc52ea935bab13eb864b4e3",
+          "reported_timestamp": "2022-01-29T21:44:28Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "b6aa712e60687fdb99f470ae7670021bb3e4cf86.json",
+          "sha256": "8eff98cbd582db04386bfebda6b77d5d02f1e953fa01306b66d638e915aee64b",
+          "reported_timestamp": "2022-01-29T21:45:27Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "b6d05c8f73ea9809588e42580f3f2a76ec60e582.json",
+          "sha256": "78422333090629405e6bd21195c219991618de538256303e26fe878b5b46f04c",
+          "reported_timestamp": "2022-01-29T21:45:27Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "stockholm",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 398021,
+      "boundary_name": "Stockholm, Solna kommun, Stockholm County, Sweden",
+      "archived_boundary_geometry_sha256": "fa5645a8998b79767521ea6165baecf61e9f6b4138c39f1d8c6f24cd868aaed0",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-18T08:52:08Z"
+      ],
+      "source_hash": "adce972fd08e190284b5f5881bfaf4b2f0ba7b3f6b1c4e12677133d92ff42641",
+      "boundary_file_hash": "14e20c15d6c7fa8293ad8773fa4380aa9c9177e0134866ded4078bc8b9a39460",
+      "raw_tiles": [
+        {
+          "filename": "809f019b13ca2d59ec875054ef2493a2e08ad590.json",
+          "sha256": "ea8aada2e6471a6f3a9f2f16fbc6aad3bf8a08c0725dd000b971d8c73a75da63",
+          "reported_timestamp": "2022-02-18T08:52:08Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "sydney",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 5750005,
+      "boundary_name": "Sydney, New South Wales, Australia",
+      "archived_boundary_geometry_sha256": "56ae703431ad1921ed8c811b87c01fdb5b4bf10af1f9eab3568c5dc5371c3869",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-07T15:38:55Z",
+        "2022-02-07T15:39:55Z",
+        "2022-02-07T15:40:59Z"
+      ],
+      "source_hash": "aa4d225d0c658b1e0f897ed6927b9444020646cec0895c00907d6dc9dc7b5e59",
+      "boundary_file_hash": "a6c4221e669880513f1b4e26e3b5922b5cfe24362384c376b722241cef426bdf",
+      "raw_tiles": [
+        {
+          "filename": "02f68bb1b0cd33e86f1dade0861b3675f1b49d7a.json",
+          "sha256": "1f032dad454c821e8028ce29d6bbb4e2950bfe26666bb41a98abaeaa729160ac",
+          "reported_timestamp": "2022-02-07T15:38:55Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "1f15ff853523b167ee5430647b6794c1006fa02d.json",
+          "sha256": "c0e1845333acb85c2ed40b8b898c5aea4c3eee126c86f260089a5a74d177b41a",
+          "reported_timestamp": "2022-02-07T15:38:55Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "6d95900f2fc22261d04a9ce79da7981126113c2a.json",
+          "sha256": "ba71442707b1fdc33dc99799c413b4929c2ecd2087662e687ee3ea995f8baa1a",
+          "reported_timestamp": "2022-02-07T15:38:55Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "91aa8100a0f01c8080145e4abaf28d586dd72d03.json",
+          "sha256": "adb048b7b90750c4c31b3530dec47b12440a7e607e02b17249ce0d9d9de0ef4c",
+          "reported_timestamp": "2022-02-07T15:39:55Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "9470aee47688901f050b2b8320740c9bf8c232d0.json",
+          "sha256": "a09d249694700b21297205b9c948c1c97306bc851b1755190155df243db76322",
+          "reported_timestamp": "2022-02-07T15:40:59Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "fc9ee261e87d79aee21870e9df51d03296065ae0.json",
+          "sha256": "f0f93a41caccc257885c765b65fc5ab0dfba489fb71b766eaf35a420b3c2f186",
+          "reported_timestamp": "2022-02-07T15:40:59Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "taipei",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 1293250,
+      "boundary_name": "Taipei, Taiwan",
+      "archived_boundary_geometry_sha256": "d086df832bb96a3ae488335100cb472d681f653768bea24d20b0744600d82b85",
+      "requested_snapshot": "2026-10-24T21:28:10Z",
+      "reported_source_dates": [
+        "2026-10-24T21:46:55Z"
+      ],
+      "source_hash": "7b57e3c50164ef8c09268a0dd9900de171e624f68077507b2d5a405a01c1e1b8",
+      "boundary_file_hash": "6394fa99b318e648f035e94910b26b9dd19a492330ac179e3ae20f2e2223ebd5",
+      "raw_tiles": [
+        {
+          "filename": "roads_00_00.json",
+          "sha256": "c2deb75196bb7255b9e5b016b7b3f230f670c83682bf54456d098057adb1338e",
+          "reported_timestamp": "2026-10-24T21:46:55Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "tel_aviv",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 1382494,
+      "boundary_name": "Tel Aviv-Yafo, Tel Aviv Subdistrict, Tel Aviv District, Israel",
+      "archived_boundary_geometry_sha256": "cb13c98a5fe95f41ec3934a661896a6dd5db5d82447f9a286afa4824865cf314",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-04-10T13:51:08Z"
+      ],
+      "source_hash": "4308d21d7eca87fde4e0e7185982af3d2255d61e88c725e5c4133958b66108eb",
+      "boundary_file_hash": "99084ecba8b464f95482976fa4518940b86fa7aa855a66ce8636d21a4de8806e",
+      "raw_tiles": [
+        {
+          "filename": "fa26690ecb9b81a250cfd24111ff94c36d93caa9.json",
+          "sha256": "e9dee2a3252274f0edea90cac3879f4eebe69d460f54dfaadb52291c479c7a9a",
+          "reported_timestamp": "2022-04-10T13:51:08Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "tokyo",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 1543125,
+      "boundary_name": "Tokyo, Japan",
+      "archived_boundary_geometry_sha256": "294312a1b53ae1efaf3f9f281a6d21be45fe4456d25e583ad79aa4814dc29542",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-01-19T18:35:38Z",
+        "2022-01-19T18:37:39Z",
+        "2022-01-19T18:38:38Z",
+        "2022-01-19T18:39:40Z",
+        "2022-01-19T18:42:39Z",
+        "2022-01-19T18:43:40Z",
+        "2022-01-19T18:44:36Z",
+        "2022-01-19T18:48:50Z",
+        "2022-01-19T18:49:52Z",
+        "2022-01-19T18:54:58Z",
+        "2022-01-19T18:56:55Z",
+        "2022-01-19T19:41:24Z"
+      ],
+      "source_hash": "fdd233b55944c3cd8f3dca1431918e60d01ef9da1c165ecaa2b8bd230e08ac30",
+      "boundary_file_hash": "0f542d17bd6762b6d3d10b450d089b344132e89c3bc3a6700b3801bfd33ba4b7",
+      "raw_tiles": [
+        {
+          "filename": "1063bd0e8f7238346db1ecc81f7dafc7e1887cf3.json",
+          "sha256": "8279370b920c2292a8ff4259c1358f9eb19074260f3e52836964dcbd7e7397e0",
+          "reported_timestamp": "2022-01-19T18:38:38Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "22d8561e66317c8f08fb0240a09e23a3e30b2b2f.json",
+          "sha256": "ea15dcef12fd830f315d5e69cb3542a87d69e5043cea9ca0da5d2f1c69eebf2c",
+          "reported_timestamp": "2022-01-19T18:44:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "269ea1b66495ad03d14e714220a5ca3e74756a34.json",
+          "sha256": "16e234d5d046cc474c5643e0e27f1dc859ed7de3a0cbcfdf2d9bc14f67d6cfdd",
+          "reported_timestamp": "2022-01-19T18:44:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "322dca17d5a04ce325a7c5870bba87d733dfe6ee.json",
+          "sha256": "a3d18d79ed5b198ecfc2c9819a880a17be4415a979112b1ea006adaa21bdc6f0",
+          "reported_timestamp": "2022-01-19T18:44:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "352836e19825424cb6e22d71222418589b075d1f.json",
+          "sha256": "827406913eb59582e6e9c5004e1af43ba9ff0ef1f3064ef00e0d104419261f42",
+          "reported_timestamp": "2022-01-19T18:44:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "36f4820a6595c7ebf25b57da44b6fd9575bb7841.json",
+          "sha256": "5bcbe6ac0d41bad27b7419ae34de514d8eb231717e7886d600bb9deaf120d4a3",
+          "reported_timestamp": "2022-01-19T18:38:38Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "5eca17c0b253924ebec64cfb7c9ac1765bd444f1.json",
+          "sha256": "82398cf72b6a4bf01af33d4b9f350f9fac176ea1444cb8cb31770d2bd1ce0d4a",
+          "reported_timestamp": "2022-01-19T18:39:40Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "64b8a1841dfa6fea75e95534929aca11f5916193.json",
+          "sha256": "15c4319f57fbb703393119b0cf33c8f5384ec74b91ecfb87d3a9a47d481e527d",
+          "reported_timestamp": "2022-01-19T18:35:38Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "77bc472146fc20266e1366fd8bc7cbaaa7ba9429.json",
+          "sha256": "6c88884ddfa9b984d7ccea04c352ee492929b9b3a8b70cd6d93d895d4fea3702",
+          "reported_timestamp": "2022-01-19T18:56:55Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "858a3ff1b8b2cf0529dc2b2aa25501d901719624.json",
+          "sha256": "0b6b9ef9f9cd57b68171f354881e6fcfa7e0afcd7ebfb60c589910fb9d588508",
+          "reported_timestamp": "2022-01-19T18:37:39Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "a363566f518d53fd92c1da240fed982afef1c07c.json",
+          "sha256": "99205d9534ede92a88225bef7c99a48de8eb0b73c4f2def76c77f4f455887396",
+          "reported_timestamp": "2022-01-19T18:54:58Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "b0833c72f24538e9db4de55eec7bb7fb9f515096.json",
+          "sha256": "3e05dd3b1c44aa00d5e8d0ccb34cdf00ade964950b292077ec2fde58b19da573",
+          "reported_timestamp": "2022-01-19T18:39:40Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "b88fb38ea9bfcc5ae6b5c8a2a544e34e670ad20b.json",
+          "sha256": "a863009ad602a45c4898d136638f4aab3221c31f3ffad3b1fe52ed89bab9945b",
+          "reported_timestamp": "2022-01-19T18:35:38Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "b899d9259f716bfeb517649d03dec716e8b03c30.json",
+          "sha256": "6181b200f82cf0fc0feac0378562976b25b9932b2fdfba121c6dddfc9f17570b",
+          "reported_timestamp": "2022-01-19T18:49:52Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "bcef0bbb79a8dbf0d08cc38891a85b0aa096222a.json",
+          "sha256": "6b5e236bd84f87a537cf3eb0a153efe95fdd551256cb808fa95afac6f2614d21",
+          "reported_timestamp": "2022-01-19T18:44:36Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "c39b5623959f68c165957f20504e69354286be8f.json",
+          "sha256": "27a7be4760ebb96b2ec249d56eef8564ab573565b2a1bb5ee70623cdae29c65f",
+          "reported_timestamp": "2022-01-19T18:42:39Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "c59e9dd14dc6deaf792f074fd8a0e5b06288b68b.json",
+          "sha256": "2dab6ae4d8a7527e16fc9efb7e7ec7231600ed7a9dcca643be35b852006c62b8",
+          "reported_timestamp": "2022-01-19T18:48:50Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "caa8ccd9a9c33715495c4047a44f24c27cad5461.json",
+          "sha256": "45def1ebf2a91b65e2d71ba958fe1adc093070cd2e86356cdc31db31c0626cfc",
+          "reported_timestamp": "2022-01-19T18:54:58Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "d5465009bcce476df999353fd8338e6e52d9df7c.json",
+          "sha256": "954b901ac1eae111277010ea4ce333961b0f2a327258a0b1d381bc39009b0288",
+          "reported_timestamp": "2022-01-19T18:48:50Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "d549cc1fb3d1676c8ac73534376c3cd65a4cc233.json",
+          "sha256": "412db118104244d1a46d0217211c73245067b142d0534d935509b7b6b48eebc8",
+          "reported_timestamp": "2022-01-19T18:43:40Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "dc37cabcef0836d27c16e402ca11b36c1a235a6e.json",
+          "sha256": "0f4b5424fd3498a920cb62a4bc55fb5c2a7818efcaff46ad86be418f14dfde46",
+          "reported_timestamp": "2022-01-19T18:35:38Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "f14e27ad870cb950f9d969a96854b0f025026cb5.json",
+          "sha256": "b5d0b21bee85a3080b37568a47f2d87787f0086e600900cded9bdff301f89d34",
+          "reported_timestamp": "2022-01-19T19:41:24Z",
+          "server_replication_timestamp": null
+        },
+        {
+          "filename": "f51c67d1929a1c01394eeadd55d6bf20f6cdca2b.json",
+          "sha256": "e0d2ff4c2bf6d1219b91e2019300a0d25708c55fd8c91d7d3d2772316dd7afd2",
+          "reported_timestamp": "2022-01-19T18:56:55Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "toronto",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 324211,
+      "boundary_name": "Toronto, Golden Horseshoe, Ontario, Canada",
+      "archived_boundary_geometry_sha256": "02aa81a2f76edfa8ac276cf2476ae259a5a5ec190c771e3f3adea729fce4d607",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-15T20:23:43Z"
+      ],
+      "source_hash": "7b65f0d94d6344135cf69939701628866aca4afef15963a03714e1301c60d9f5",
+      "boundary_file_hash": "e2ad6f70082a3205e62314a0de2ec12b0bdee92f0819a02148a93f7b26046ba6",
+      "raw_tiles": [
+        {
+          "filename": "1822aa5f4d1e9ab405635002ea3843a190557206.json",
+          "sha256": "58f55f4781cbbc8f12a595d7cedfaccc4b08fe2367cdf24579aae5c046c74a87",
+          "reported_timestamp": "2022-02-15T20:23:43Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "vancouver",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 1852574,
+      "boundary_name": "Vancouver, District of North Vancouver, Metro Vancouver Regional District, British Columbia, Canada",
+      "archived_boundary_geometry_sha256": "ec24768a674901bf55462e1444cee6370c3e5ea98407ecfe0caacd189b2f97ee",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-19T14:14:28Z"
+      ],
+      "source_hash": "e3c9b29c180857340b30e2c11409ad5142cc424ec93e0e4e997238edd4bc577f",
+      "boundary_file_hash": "0fe567f7b09e5b34694ddfa714ef46a8e96afadafcc83bca0f5618424e9dc65c",
+      "raw_tiles": [
+        {
+          "filename": "d2cc8be932e41e649a81ebc7113e01c2355cf508.json",
+          "sha256": "30b31dbbc1bc2dd4d22eeb3a2cdf624fda23145f0e245bfb275733a61d202b53",
+          "reported_timestamp": "2022-02-19T14:14:28Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "vienna",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 109166,
+      "boundary_name": "Vienna, Austria",
+      "archived_boundary_geometry_sha256": "4c2e44976bcbeb98186bb4762142e43fe4716b6df3612c831f21af955f7b2aa6",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-15T20:10:23Z"
+      ],
+      "source_hash": "4f9eb0e5636ab62d64c856cd19134a255c40ecdf488493109bd999be28381e3b",
+      "boundary_file_hash": "a8818762434d8b666636359e0cfdcf80568dd0977dc2200bf95c5e03331776ec",
+      "raw_tiles": [
+        {
+          "filename": "3658a4cb3b6df8fa58611e2720d8e5a2c2f93aa0.json",
+          "sha256": "54271d42ff510084cb02fccdf50baa2ac88a64f6dfa242a7426a026961385114",
+          "reported_timestamp": "2022-02-15T20:10:23Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "washington",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 5396194,
+      "boundary_name": "Washington, District of Columbia, United States",
+      "archived_boundary_geometry_sha256": "d3c4c4171a53ccd01386338dc1b96bb80553d0f3dee4d04864c370399781eff9",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-09T17:30:11Z"
+      ],
+      "source_hash": "96be7d67e56dcc4f7b84bb00aa951990cd54d240f6c8159908c930855437581a",
+      "boundary_file_hash": "a3095792c0025245610681da178e93767128f9a43864106e4331b4a2f3fc84e8",
+      "raw_tiles": [
+        {
+          "filename": "930f9bb61777c9b743c3ba9a1558d0641e1d3530.json",
+          "sha256": "3f74f35121adf3569d341be9db7412023c4539bff8ed34c4ebdfd134285045f9",
+          "reported_timestamp": "2022-02-09T17:30:11Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    },
+    {
+      "slug": "zurich",
+      "boundary_osm_type": "relation",
+      "boundary_osm_id": 1682248,
+      "boundary_name": "Zurich, District Zurich, Zurich, Switzerland",
+      "archived_boundary_geometry_sha256": "2b6cde30dec1715cbdaa0788239180945aefcffc1a82b51ac1298d83ca914877",
+      "requested_snapshot": null,
+      "reported_source_dates": [
+        "2022-02-15T20:46:54Z"
+      ],
+      "source_hash": "b643d5219397844c01dd4046cfe2f133f875e30bb53120ac4f336180b90e0d0d",
+      "boundary_file_hash": "d2c7a7ad4c609fe301ccb87f1b0c7562c8065dbf3e1fa21d33040f8da55cbc67",
+      "raw_tiles": [
+        {
+          "filename": "31e44c6b671de5bd4b6ab2719bba198cd769ec14.json",
+          "sha256": "26cee311c7a7093719c4c923da6b1f7565f46fa62323f80c8fd9f4f35c480b82",
+          "reported_timestamp": "2022-02-15T20:46:54Z",
+          "server_replication_timestamp": null
+        }
+      ],
+      "source_coverage_note": "The retained road universe is inherited from the source download. Filtering cannot restore roads missing from the historical query."
+    }
+  ]
+}

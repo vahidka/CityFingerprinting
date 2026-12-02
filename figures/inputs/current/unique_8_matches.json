@@ -1,0 +1,322 @@
+[
+  {
+    "slug": "amsterdam",
+    "roots_tested": 13184,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "ankara",
+    "roots_tested": 118744,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "bangkok",
+    "roots_tested": 188934,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "barcelona",
+    "roots_tested": 8894,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "beijing",
+    "roots_tested": 167821,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "berlin",
+    "roots_tested": 28373,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "boston",
+    "roots_tested": 13404,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "brusselscapital",
+    "roots_tested": 13105,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "buenos_aires",
+    "roots_tested": 17908,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "cairo",
+    "roots_tested": 131587,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "chigago",
+    "roots_tested": 96703,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "copenhagen",
+    "roots_tested": 7137,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "dubai",
+    "roots_tested": 52466,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "dublin",
+    "roots_tested": 11458,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "frankfurt",
+    "roots_tested": 9445,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "fukuoka",
+    "roots_tested": 217769,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "geneva",
+    "roots_tested": 1726,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "helsinki",
+    "roots_tested": 9704,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "hong_kong",
+    "roots_tested": 2936,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "istanbul",
+    "roots_tested": 196084,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "izmir",
+    "roots_tested": 133839,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "jakarta",
+    "roots_tested": 126460,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "juhansburg",
+    "roots_tested": 84872,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "kuala_lumpur",
+    "roots_tested": 20972,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "lasvegas",
+    "roots_tested": 22953,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "london",
+    "roots_tested": 126958,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "los_angeles",
+    "roots_tested": 53255,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "madrid",
+    "roots_tested": 30702,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "melbourne",
+    "roots_tested": 203392,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "mexico_city",
+    "roots_tested": 125401,
+    "matches": 1,
+    "root_ids": [
+      "1395435615"
+    ]
+  },
+  {
+    "slug": "milan",
+    "roots_tested": 13045,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "moscow",
+    "roots_tested": 17261,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "mumbai",
+    "roots_tested": 32303,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "newyork",
+    "roots_tested": 55229,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "osaka",
+    "roots_tested": 253150,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "ottawa",
+    "roots_tested": 22718,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "paris",
+    "roots_tested": 9926,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "rodos",
+    "roots_tested": 7826,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "san_francisco",
+    "roots_tested": 9533,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "sao_paulo",
+    "roots_tested": 122003,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "seoul",
+    "roots_tested": 67991,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "shanghai",
+    "roots_tested": 62660,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "singapur",
+    "roots_tested": 23580,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "stockholm",
+    "roots_tested": 13281,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "sydney",
+    "roots_tested": 111588,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "taipei",
+    "roots_tested": 12150,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "tel_aviv",
+    "roots_tested": 6502,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "tokyo",
+    "roots_tested": 276689,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "toronto",
+    "roots_tested": 27435,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "vancouver",
+    "roots_tested": 7632,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "vienna",
+    "roots_tested": 15721,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "washington",
+    "roots_tested": 10097,
+    "matches": 0,
+    "root_ids": []
+  },
+  {
+    "slug": "zurich",
+    "roots_tested": 4340,
+    "matches": 0,
+    "root_ids": []
+  }
+]

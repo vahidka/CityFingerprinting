@@ -1,0 +1,23 @@
+{
+  "corrected_copenhagen": true,
+  "cities": 53,
+  "global_complete": true,
+  "global_complete_scope": "Top three patterns at each hop certified against updated omitted-pattern bounds",
+  "selected_counts_independently_verified": true,
+  "unchanged_city_archives": 52,
+  "replaced_study_area": "Copenhagen Municipality, Denmark",
+  "boundary_osm_id": 2192363,
+  "country_code": "dk",
+  "algorithm": "exact-incidence-v1",
+  "global_pattern_eligible_vertices": 3222867,
+  "sketch_candidate_vertices": 3418846,
+  "new_omitted_pattern_upper_bounds": [
+    0,
+    161,
+    219,
+    102,
+    71
+  ],
+  "source_graph_sha256": "d729e31bfbdaa4892d42089aee487a47fabadcedba38c3cdccc269bbd4991f33",
+  "dataset_version": "corrected53-copenhagen-dk-2026-12-03"
+}

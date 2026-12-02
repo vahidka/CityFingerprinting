@@ -1,0 +1,23 @@
+{
+  "colors": {
+    "1": "#d6efb3",
+    "2": "#c4e8b4",
+    "3": "#a5dcb7",
+    "4": "#85cfba",
+    "5": "#67c4be",
+    "6": "#4cbac2",
+    "7": "#37acc3",
+    "8": "#269bc1",
+    "9": "#1e88bc",
+    "10": "#2072b1",
+    "11": "#225ca7",
+    "12": "#24489d",
+    "13": "#253595",
+    "14": "#192b7c",
+    "15": "#0d2161"
+  },
+  "never_unique_color": "#d6efb3",
+  "never_unique_analytical_hop": null,
+  "diameter_formula": "d(h) = d(1) * 1.02**(h-1)",
+  "never_unique_diameter": "d(1)"
+}

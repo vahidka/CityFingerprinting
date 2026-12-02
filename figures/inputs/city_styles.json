@@ -1,0 +1,267 @@
+{
+  "copenhagen": {
+    "color": "#332288",
+    "marker": "X",
+    "facecolor": "#332288"
+  },
+  "geneva": {
+    "color": "#D55E00",
+    "marker": "s",
+    "facecolor": "#D55E00"
+  },
+  "washington": {
+    "color": "#009E73",
+    "marker": "^",
+    "facecolor": "#009E73"
+  },
+  "amsterdam": {
+    "color": "#0072B2",
+    "marker": "o",
+    "facecolor": "#0072B2"
+  },
+  "barcelona": {
+    "color": "#D55E00",
+    "marker": "s",
+    "facecolor": "#D55E00"
+  },
+  "berlin": {
+    "color": "#009E73",
+    "marker": "^",
+    "facecolor": "#009E73"
+  },
+  "boston": {
+    "color": "#CC79A7",
+    "marker": "D",
+    "facecolor": "#CC79A7"
+  },
+  "brusselscapital": {
+    "color": "#8C564B",
+    "marker": "v",
+    "facecolor": "#8C564B"
+  },
+  "buenos_aires": {
+    "color": "#6A3D9A",
+    "marker": "P",
+    "facecolor": "#6A3D9A"
+  },
+  "frankfurt": {
+    "color": "#E69F00",
+    "marker": "X",
+    "facecolor": "#E69F00"
+  },
+  "hong_kong": {
+    "color": "#17A2B8",
+    "marker": "<",
+    "facecolor": "#17A2B8"
+  },
+  "madrid": {
+    "color": "#C62828",
+    "marker": ">",
+    "facecolor": "#C62828"
+  },
+  "milan": {
+    "color": "#536878",
+    "marker": "p",
+    "facecolor": "#536878"
+  },
+  "moscow": {
+    "color": "#7A9A01",
+    "marker": "h",
+    "facecolor": "#7A9A01"
+  },
+  "ottawa": {
+    "color": "#D45087",
+    "marker": "8",
+    "facecolor": "#D45087"
+  },
+  "paris": {
+    "color": "#252525",
+    "marker": "d",
+    "facecolor": "#252525"
+  },
+  "seoul": {
+    "color": "#56B4E9",
+    "marker": "o",
+    "facecolor": "white"
+  },
+  "shanghai": {
+    "color": "#B15928",
+    "marker": "s",
+    "facecolor": "white"
+  },
+  "taipei": {
+    "color": "#66A61E",
+    "marker": "^",
+    "facecolor": "white"
+  },
+  "tel_aviv": {
+    "color": "#E7298A",
+    "marker": "D",
+    "facecolor": "white"
+  },
+  "toronto": {
+    "color": "#7570B3",
+    "marker": "v",
+    "facecolor": "white"
+  },
+  "vancouver": {
+    "color": "#A6761D",
+    "marker": "P",
+    "facecolor": "white"
+  },
+  "vienna": {
+    "color": "#1B9E77",
+    "marker": "X",
+    "facecolor": "white"
+  },
+  "zurich": {
+    "color": "#A50F15",
+    "marker": "<",
+    "facecolor": "white"
+  },
+  "ankara": {
+    "color": "#0072B2",
+    "marker": "o",
+    "facecolor": "#0072B2"
+  },
+  "beijing": {
+    "color": "#D55E00",
+    "marker": "s",
+    "facecolor": "#D55E00"
+  },
+  "cairo": {
+    "color": "#009E73",
+    "marker": "^",
+    "facecolor": "#009E73"
+  },
+  "chigago": {
+    "color": "#CC79A7",
+    "marker": "D",
+    "facecolor": "#CC79A7"
+  },
+  "fukuoka": {
+    "color": "#8C564B",
+    "marker": "v",
+    "facecolor": "#8C564B"
+  },
+  "helsinki": {
+    "color": "#6A3D9A",
+    "marker": "P",
+    "facecolor": "#6A3D9A"
+  },
+  "istanbul": {
+    "color": "#E69F00",
+    "marker": "X",
+    "facecolor": "#E69F00"
+  },
+  "izmir": {
+    "color": "#17A2B8",
+    "marker": "<",
+    "facecolor": "#17A2B8"
+  },
+  "kuala_lumpur": {
+    "color": "#C62828",
+    "marker": ">",
+    "facecolor": "#C62828"
+  },
+  "los_angeles": {
+    "color": "#536878",
+    "marker": "p",
+    "facecolor": "#536878"
+  },
+  "mumbai": {
+    "color": "#7A9A01",
+    "marker": "h",
+    "facecolor": "#7A9A01"
+  },
+  "newyork": {
+    "color": "#D45087",
+    "marker": "8",
+    "facecolor": "#D45087"
+  },
+  "osaka": {
+    "color": "#252525",
+    "marker": "d",
+    "facecolor": "#252525"
+  },
+  "rodos": {
+    "color": "#56B4E9",
+    "marker": "o",
+    "facecolor": "white"
+  },
+  "san_francisco": {
+    "color": "#B15928",
+    "marker": "s",
+    "facecolor": "white"
+  },
+  "sao_paulo": {
+    "color": "#66A61E",
+    "marker": "^",
+    "facecolor": "white"
+  },
+  "singapur": {
+    "color": "#E7298A",
+    "marker": "D",
+    "facecolor": "white"
+  },
+  "stockholm": {
+    "color": "#7570B3",
+    "marker": "v",
+    "facecolor": "white"
+  },
+  "tokyo": {
+    "color": "#A6761D",
+    "marker": "P",
+    "facecolor": "white"
+  },
+  "dubai": {
+    "color": "#0072B2",
+    "marker": "o",
+    "facecolor": "#0072B2"
+  },
+  "dublin": {
+    "color": "#D55E00",
+    "marker": "s",
+    "facecolor": "#D55E00"
+  },
+  "jakarta": {
+    "color": "#009E73",
+    "marker": "^",
+    "facecolor": "#009E73"
+  },
+  "juhansburg": {
+    "color": "#CC79A7",
+    "marker": "D",
+    "facecolor": "#CC79A7"
+  },
+  "lasvegas": {
+    "color": "#8C564B",
+    "marker": "v",
+    "facecolor": "#8C564B"
+  },
+  "london": {
+    "color": "#6A3D9A",
+    "marker": "P",
+    "facecolor": "#6A3D9A"
+  },
+  "melbourne": {
+    "color": "#E69F00",
+    "marker": "X",
+    "facecolor": "#E69F00"
+  },
+  "mexico_city": {
+    "color": "#17A2B8",
+    "marker": "<",
+    "facecolor": "#17A2B8"
+  },
+  "sydney": {
+    "color": "#C62828",
+    "marker": ">",
+    "facecolor": "#C62828"
+  },
+  "bangkok": {
+    "color": "#e97950",
+    "marker": "o",
+    "facecolor": "#e97950"
+  }
+}

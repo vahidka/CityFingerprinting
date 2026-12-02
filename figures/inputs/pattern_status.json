@@ -1,0 +1,7 @@
+{
+  "corrected_copenhagen": false,
+  "status": "historical illustration seeds awaiting aggregate refresh",
+  "scope": "Historical globals and progressive counts used the former 33 node Copenhagen village. Current topology is Copenhagen Denmark with 7137 nodes.",
+  "command": "python figures/recompute_patterns.py",
+  "unique_command": "python figures/unique_sketches.py"
+}
